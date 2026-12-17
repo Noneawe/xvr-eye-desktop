@@ -1,0 +1,301 @@
+Live
+Playback
+Recorders
+Alarms
+Add recorder...
+Edit...
+Remove
+Refresh
+Add all channels to view
+Open playback
+Name
+Address
+Port
+User
+Password
+Save
+Cancel
+Grid
+Tour
+Tour interval (s)
+View
+Language
+Automatic
+Quit
+Page
+Previous page
+Next page
+Snapshot
+Remove from view
+Maximize / restore
+Drop a camera here
+Double-click a channel in the list to add it
+Connecting...
+Offline
+Play
+Pause
+Previous event
+Next event
+Previous recording
+Next recording
+Recent
+min ago
+Zoom in
+Zoom out
+Previous day
+Next day
+Speed
+Channel
+Recorder
+No recordings on this day
+Recording
+Event (motion)
+Go to
+End of recording
+Saved
+Time
+Event
+No alarms yet
+Double-click: open playback
+Seeking...
+Space: pause · Left/Right: 10 s (Shift: 1 min) · N/P: event · wheel: zoom
+Main stream (HD)
+Sub stream (SD)
+No recorders. Use Recorders > Add recorder.
+Export clip...
+Export
+Close
+Cancelled
+From (HH:MM:SS)
+To (HH:MM:SS)
+Include audio
+Fast transfer (faster than real time when the link allows)
+The video is copied without re-encoding; the cut starts at the keyframe before the start time.
+Use HH:MM:SS
+The clip must be at least 10 seconds long
+The clip can be at most 4 hours long
+File
+Browse...
+Edit recorder
+Add recorder
+Remove recorder
+Add to view
+In the live view
+Double-click: add to view
+Drag to a tile
+Restart the application to change the language.
+Full screen
+Stretch sub streams to 16:9
+Shows 4:3 sub streams in the same 16:9 shape as the main stream
+Manage recorder
+Save as JSON...
+Filter...
+Setting
+Value
+Copy
+Read-only view. Serial numbers, MAC addresses and credentials are hidden. Settings can be changed only in the recorder's own menu or the official app.
+Model
+Firmware
+Built
+Uptime
+Channels
+Disks
+Overview
+Recording setup
+Cameras
+Storage
+Network
+Time and region
+Accounts
+Advanced
+Model, firmware, health of the recorder at a glance
+Connected cameras: status and video settings of the main and sub streams
+How and when channels are recorded, and what happens when the disk is full
+Hard disks, free space and the time range of the stored recordings
+Address, ports and time server of the recorder
+Clock, date and time formats, language, daylight saving
+Users and permission groups of the recorder
+Every setting read from the recorder as a raw tree, with filter and export
+Yes
+No
+On
+Off
+off
+Device
+State
+Capabilities
+Software version reported by the recorder
+Cameras online
+Connected clients
+Sessions currently open on the recorder (including this one)
+Raw value reported by the recorder; the unit is not confirmed
+Alarm inputs / outputs
+Audio inputs
+Two-way audio
+Status
+Resolution
+Main stream (recording)
+Sub stream (live grid)
+Audio
+Camera
+When the disk is full
+Mode
+OverWrite: the oldest recordings are replaced; otherwise recording stops
+Low space alert
+Enabled
+Alert below (% free)
+Record mode
+Pre-record
+File length
+Redundancy
+Recording settings per camera. The weekly schedule is under Advanced > Record.
+Disk
+Partition
+Role
+Size
+Free
+Oldest recording
+Newest recording
+Recording now
+Spare
+OK
+Sizes assume the recorder reports megabytes. Formatting and partitioning are not available here.
+DHCP
+IP address
+Subnet mask
+Gateway
+Host name
+Ports and limits
+Media port (TCP)
+The port this application connects to
+Web port (HTTP)
+SSL port
+UDP port
+Max connections
+Transfer plan
+Time server (NTP)
+Server
+Update period (min)
+Time zone
+Raw value reported by the recorder
+Clock
+Difference to this computer (s)
+Recorder time minus the time of this computer; timeline positions use the recorder clock
+Automatic time (NTP)
+Format
+Date format
+Date separator
+Time format
+Video format
+Daylight saving
+Rule
+Users
+Groups
+Group
+Description
+Built-in
+Shared login
+Permissions
+Passwords and their hashes are never read into this application.
+Settings
+Startup
+Snapshots
+Playback settings
+Alarm settings
+Appearance
+About
+What happens when the application starts, and which streams are used
+Recorders and accounts, with a connection test
+Where and how MP4 clips are saved
+Where and how still pictures are saved
+Defaults of the playback view
+How alarms are signalled
+Language and tour
+Configuration file, privacy and reset
+When the application starts
+Wait for me: show the live view and connect to the cameras only when I press Connect
+Connect to the cameras at once
+Open tab
+Grid layout
+Last used
+The recorder tree, alarms and the Recorder tab always connect: only the video streams wait.
+Video streams in the live grid
+Sub stream: low load, best for many cameras (recommended)
+Main stream: full quality, heavy on network and CPU
+Automatic: main stream for a 1×1 grid, sub stream otherwise
+Stretch sub streams to 16:9 like the main stream
+A maximized tile (double-click) always switches to the main stream. Changes apply to the next connection.
+Add...
+Test connection
+Connection test
+Testing...
+Select a recorder first.
+Connected
+Passwords are stored in the configuration file in plain text. The test only reads: it logs in, asks for device information and the clock, then disconnects.
+Connect and log in
+Read device information
+Read recorder clock
+Log in
+Folder
+Export folder
+Snapshot folder
+Open folder
+Default
+Defaults of the export window
+File name
+Name template
+Example
+If the file exists
+Add a number to the name (name_2)
+Overwrite the old file
+Ask me
+Available fields
+Characters not allowed in file names are replaced with _.
+File format
+JPEG quality
+lossless, large
+smaller
+In playback the time of the picture is the recorder time, in the live view this computer's time.
+Where playback starts
+Near the newest recording of the day
+A number of minutes before now
+Controls
+Default speed
+Jump step (arrow keys, -/+ buttons)
+When a recorder reports motion or another alarm
+Blink the red frame of the camera for
+Play a beep
+Alarms from all recorders are listed in the panel on the right; double-click an entry to open the recording.
+Configuration file
+Recorder passwords are stored in this file in plain text (readable only by your user on Linux). Keep the file out of backups and repositories.
+Reset
+Reset settings to defaults
+Reset all settings on this tab to their defaults? Recorders and cameras are kept.
+Read-only client for recorders that speak DVRIP / XMEye. It never changes settings, deletes recordings or formats disks on the recorder.
+File exists
+The file already exists
+Overwrite
+Add a number
+Snapshot failed
+Connect
+Disconnect
+Connect to the cameras
+Stop all camera streams
+Not connected
+Export MP4
+No recorders yet. Add the first one to see its cameras here.
+Add a recorder (Ctrl+N)
+Add new recorder...
+Recorder added
+double-click a camera in the list to show it
+Enter the address (IP or host name) of the recorder as in the official app. The default port is 34567; the user is usually admin.
+Press Cancel to stop the export first.
+Recorder clock
+Motion
+Human
+Alarm
+Loading...
+Theme
+Dark
+Light
+Automatic (follows the system)

@@ -1,0 +1,301 @@
+Live
+Wiedergabe
+Rekorder
+Alarme
+Rekorder hinzufügen...
+Bearbeiten...
+Entfernen
+Aktualisieren
+Alle Kanäle zur Ansicht hinzufügen
+Wiedergabe öffnen
+Name
+Adresse
+Port
+Benutzer
+Passwort
+Speichern
+Abbrechen
+Raster
+Rundgang
+Rundgang-Intervall (s)
+Ansicht
+Sprache
+Automatisch
+Beenden
+Seite
+Vorherige Seite
+Nächste Seite
+Schnappschuss
+Aus der Ansicht entfernen
+Maximieren / Wiederherstellen
+Kamera hierher ziehen
+Doppelklick auf einen Kanal in der Liste, um ihn hinzuzufügen
+Verbindung wird hergestellt...
+Offline
+Wiedergabe
+Pause
+Vorheriges Ereignis
+Nächstes Ereignis
+Vorherige Aufnahme
+Nächste Aufnahme
+Zuletzt
+Min. her
+Vergrößern
+Verkleinern
+Vorheriger Tag
+Nächster Tag
+Geschwindigkeit
+Kanal
+Rekorder
+Keine Aufnahmen an diesem Tag
+Aufnahme
+Ereignis (Bewegung)
+Gehe zu
+Ende der Aufnahme
+Gespeichert
+Zeit
+Ereignis
+Noch keine Alarme
+Doppelklick: Wiedergabe öffnen
+Suche läuft...
+Leertaste: Pause · Links/Rechts: 10 s (Umschalt: 1 Min.) · N/P: Ereignis · Mausrad: Zoom
+Hauptstream (HD)
+Substream (SD)
+Keine Rekorder. Rekorder > Rekorder hinzufügen verwenden.
+Clip exportieren...
+Exportieren
+Schließen
+Abgebrochen
+Von (HH:MM:SS)
+Bis (HH:MM:SS)
+Audio einschließen
+Schnelle Übertragung (schneller als Echtzeit, wenn die Verbindung es erlaubt)
+Das Video wird ohne Neucodierung kopiert; der Schnitt beginnt am Keyframe vor der Startzeit.
+HH:MM:SS verwenden
+Der Clip muss mindestens 10 Sekunden lang sein
+Der Clip darf höchstens 4 Stunden lang sein
+Datei
+Durchsuchen...
+Rekorder bearbeiten
+Rekorder hinzufügen
+Rekorder entfernen
+Zur Ansicht hinzufügen
+In der Live-Ansicht
+Doppelklick: zur Ansicht hinzufügen
+Auf eine Kachel ziehen
+Starten Sie die Anwendung neu, um die Sprache zu ändern.
+Vollbild
+Substreams auf 16:9 strecken
+Zeigt 4:3-Substreams im gleichen 16:9-Format wie den Hauptstream
+Rekorder verwalten
+Als JSON speichern...
+Filtern...
+Einstellung
+Wert
+Kopieren
+Nur-Lese-Ansicht. Seriennummern, MAC-Adressen und Zugangsdaten sind ausgeblendet. Einstellungen lassen sich nur im Menü des Rekorders oder in der offiziellen App ändern.
+Modell
+Firmware
+Erstellt
+Laufzeit
+Kanäle
+Festplatten
+Übersicht
+Aufnahme-Einstellungen
+Kameras
+Speicher
+Netzwerk
+Zeit und Region
+Konten
+Erweitert
+Modell, Firmware und Zustand des Rekorders auf einen Blick
+Angeschlossene Kameras: Status und Videoeinstellungen von Haupt- und Substream
+Wie und wann Kanäle aufgezeichnet werden und was bei voller Festplatte passiert
+Festplatten, freier Speicher und Zeitraum der gespeicherten Aufnahmen
+Adresse, Ports und Zeitserver des Rekorders
+Uhr, Datums- und Zeitformate, Sprache, Sommerzeit
+Benutzer und Berechtigungsgruppen des Rekorders
+Alle vom Rekorder gelesenen Einstellungen als Rohbaum, mit Filter und Export
+Ja
+Nein
+Ein
+Aus
+aus
+Gerät
+Zustand
+Funktionen
+Vom Rekorder gemeldete Softwareversion
+Kameras online
+Verbundene Clients
+Derzeit auf dem Rekorder geöffnete Sitzungen (einschließlich dieser)
+Vom Rekorder gemeldeter Rohwert; die Einheit ist nicht bestätigt
+Alarmeingänge / -ausgänge
+Audioeingänge
+Gegensprechen
+Status
+Auflösung
+Hauptstream (Aufnahme)
+Substream (Live-Raster)
+Audio
+Kamera
+Wenn die Festplatte voll ist
+Modus
+OverWrite: Die ältesten Aufnahmen werden ersetzt; sonst stoppt die Aufnahme
+Warnung bei wenig Speicher
+Aktiviert
+Warnen unter (% frei)
+Aufnahmemodus
+Vorab-Aufnahme
+Dateilänge
+Redundanz
+Aufnahmeeinstellungen pro Kamera. Der Wochenplan befindet sich unter Erweitert > Record.
+Festplatte
+Partition
+Rolle
+Größe
+Frei
+Älteste Aufnahme
+Neueste Aufnahme
+Nimmt gerade auf
+Reserve
+OK
+Die Größen gehen davon aus, dass der Rekorder Megabyte meldet. Formatieren und Partitionieren sind hier nicht möglich.
+DHCP
+IP-Adresse
+Subnetzmaske
+Gateway
+Hostname
+Ports und Limits
+Medienport (TCP)
+Der Port, mit dem sich diese Anwendung verbindet
+Web-Port (HTTP)
+SSL-Port
+UDP-Port
+Max. Verbindungen
+Übertragungsplan
+Zeitserver (NTP)
+Server
+Aktualisierungsintervall (Min.)
+Zeitzone
+Vom Rekorder gemeldeter Rohwert
+Uhr
+Unterschied zu diesem Computer (s)
+Rekorderzeit minus Zeit dieses Computers; Positionen auf der Zeitleiste nutzen die Rekorderzeit
+Automatische Zeit (NTP)
+Format
+Datumsformat
+Datumstrennzeichen
+Zeitformat
+Videoformat
+Sommerzeit
+Regel
+Benutzer
+Gruppen
+Gruppe
+Beschreibung
+Integriert
+Gemeinsame Anmeldung
+Berechtigungen
+Passwörter und ihre Hashes werden nie in diese Anwendung gelesen.
+Einstellungen
+Start
+Schnappschüsse
+Wiedergabe-Einstellungen
+Alarm-Einstellungen
+Darstellung
+Info
+Was beim Start der Anwendung passiert und welche Streams verwendet werden
+Rekorder und Konten, mit Verbindungstest
+Wo und wie MP4-Clips gespeichert werden
+Wo und wie Standbilder gespeichert werden
+Standardwerte der Wiedergabeansicht
+Wie Alarme signalisiert werden
+Sprache und Rundgang
+Konfigurationsdatei, Datenschutz und Zurücksetzen
+Beim Start der Anwendung
+Warten: Live-Ansicht zeigen und erst auf Klick auf „Verbinden“ mit den Kameras verbinden
+Sofort mit den Kameras verbinden
+Tab öffnen
+Rasterlayout
+Zuletzt verwendet
+Rekorderliste, Alarme und der Tab Rekorder verbinden sich immer: nur die Videostreams warten.
+Videostreams im Live-Raster
+Substream: geringe Last, am besten für viele Kameras (empfohlen)
+Hauptstream: volle Qualität, belastet Netzwerk und CPU stark
+Automatisch: Hauptstream bei 1×1-Raster, sonst Substream
+Substreams wie den Hauptstream auf 16:9 strecken
+Eine maximierte Kachel (Doppelklick) wechselt immer zum Hauptstream. Änderungen gelten ab der nächsten Verbindung.
+Hinzufügen...
+Verbindung testen
+Verbindungstest
+Test läuft...
+Wählen Sie zuerst einen Rekorder aus.
+Verbunden
+Passwörter werden im Klartext in der Konfigurationsdatei gespeichert. Der Test liest nur: Er meldet sich an, fragt Geräteinformationen und die Uhrzeit ab und trennt dann die Verbindung.
+Verbinden und anmelden
+Geräteinformationen lesen
+Rekorderuhr lesen
+Anmelden
+Ordner
+Exportordner
+Schnappschuss-Ordner
+Ordner öffnen
+Standard
+Standardwerte des Exportfensters
+Dateiname
+Namensvorlage
+Beispiel
+Wenn die Datei existiert
+Nummer an den Namen anhängen (name_2)
+Alte Datei überschreiben
+Nachfragen
+Verfügbare Felder
+Unzulässige Zeichen in Dateinamen werden durch _ ersetzt.
+Dateiformat
+JPEG-Qualität
+verlustfrei, groß
+kleiner
+In der Wiedergabe ist die Zeit des Bildes die Rekorderzeit, in der Live-Ansicht die Zeit dieses Computers.
+Wo die Wiedergabe beginnt
+Nahe der neuesten Aufnahme des Tages
+Einige Minuten vor jetzt
+Steuerung
+Standardgeschwindigkeit
+Sprungweite (Pfeiltasten, -/+-Tasten)
+Wenn ein Rekorder Bewegung oder einen anderen Alarm meldet
+Roten Rahmen der Kamera blinken lassen für
+Signalton abspielen
+Alarme aller Rekorder werden im Bereich rechts aufgelistet; Doppelklick auf einen Eintrag öffnet die Aufnahme.
+Konfigurationsdatei
+Rekorder-Passwörter werden in dieser Datei im Klartext gespeichert (unter Linux nur für Ihren Benutzer lesbar). Halten Sie die Datei aus Backups und Repositories heraus.
+Zurücksetzen
+Einstellungen auf Standard zurücksetzen
+Alle Einstellungen dieses Tabs auf Standard zurücksetzen? Rekorder und Kameras bleiben erhalten.
+Nur-Lese-Client für Rekorder, die DVRIP / XMEye sprechen. Er ändert nie Einstellungen, löscht keine Aufnahmen und formatiert keine Festplatten auf dem Rekorder.
+Datei existiert
+Die Datei existiert bereits
+Überschreiben
+Nummer anhängen
+Schnappschuss fehlgeschlagen
+Verbinden
+Trennen
+Mit den Kameras verbinden
+Alle Kamerastreams stoppen
+Nicht verbunden
+MP4 exportieren
+Noch keine Rekorder. Fügen Sie den ersten hinzu, um seine Kameras hier zu sehen.
+Rekorder hinzufügen (Strg+N)
+Neuen Rekorder hinzufügen...
+Rekorder hinzugefügt
+Doppelklick auf eine Kamera in der Liste, um sie anzuzeigen
+Geben Sie die Adresse (IP oder Hostname) des Rekorders wie in der offiziellen App ein. Standardport ist 34567; der Benutzer ist meist admin.
+Drücken Sie zuerst auf Abbrechen, um den Export zu stoppen.
+Rekorderuhr
+Bewegung
+Mensch
+Alarm
+Wird geladen...
+Design
+Dunkel
+Hell
+Automatisch (folgt dem System)

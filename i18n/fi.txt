@@ -1,0 +1,301 @@
+Live
+Toisto
+Tallentimet
+Hälytykset
+Lisää tallennin...
+Muokkaa...
+Poista
+Päivitä
+Lisää kaikki kanavat näkymään
+Avaa toisto
+Nimi
+Osoite
+Portti
+Käyttäjä
+Salasana
+Tallenna
+Peruuta
+Ruudukko
+Kierto
+Kiertoväli (s)
+Näytä
+Kieli
+Automaattinen
+Lopeta
+Sivu
+Edellinen sivu
+Seuraava sivu
+Tilannekuva
+Poista näkymästä
+Suurenna / palauta
+Pudota kamera tähän
+Lisää kanava kaksoisnapsauttamalla sitä luettelossa
+Yhdistetään...
+Ei yhteyttä
+Toista
+Tauko
+Edellinen tapahtuma
+Seuraava tapahtuma
+Edellinen tallenne
+Seuraava tallenne
+Viimeaikaiset
+min sitten
+Lähennä
+Loitonna
+Edellinen päivä
+Seuraava päivä
+Nopeus
+Kanava
+Tallennin
+Ei tallenteita tänä päivänä
+Tallenne
+Tapahtuma (liike)
+Siirry
+Tallenteen loppu
+Tallennettu
+Aika
+Tapahtuma
+Ei vielä hälytyksiä
+Kaksoisnapsautus: avaa toisto
+Haetaan...
+Välilyönti: tauko · Vasen/Oikea: 10 s (Vaihto: 1 min) · N/P: tapahtuma · rulla: zoomaus
+Pääsuoratoisto (HD)
+Alasuoratoisto (SD)
+Ei tallentimia. Käytä Tallentimet > Lisää tallennin.
+Vie klippi...
+Vie
+Sulje
+Peruutettu
+Alkaen (HH:MM:SS)
+Asti (HH:MM:SS)
+Sisällytä ääni
+Nopea siirto (reaaliaikaa nopeampi, jos yhteys sallii)
+Video kopioidaan ilman uudelleenkoodausta; leikkaus alkaa aloitusaikaa edeltävästä avainkuvasta.
+Käytä muotoa HH:MM:SS
+Klipin on oltava vähintään 10 sekuntia pitkä
+Klippi voi olla enintään 4 tuntia pitkä
+Tiedosto
+Selaa...
+Muokkaa tallenninta
+Lisää tallennin
+Poista tallennin
+Lisää näkymään
+Live-näkymässä
+Kaksoisnapsautus: lisää näkymään
+Vedä ruutuun
+Käynnistä sovellus uudelleen vaihtaaksesi kielen.
+Koko näyttö
+Venytä alasuoratoistot 16:9-kokoon
+Näyttää 4:3-alasuoratoistot samassa 16:9-muodossa kuin pääsuoratoiston
+Hallitse tallenninta
+Tallenna JSON-tiedostona...
+Suodata...
+Asetus
+Arvo
+Kopioi
+Vain luku -näkymä. Sarjanumerot, MAC-osoitteet ja tunnistetiedot on piilotettu. Asetuksia voi muuttaa vain tallentimen omasta valikosta tai virallisesta sovelluksesta.
+Malli
+Laiteohjelmisto
+Käännetty
+Käyttöaika
+Kanavat
+Levyt
+Yleiskatsaus
+Tallennusasetukset
+Kamerat
+Tallennustila
+Verkko
+Aika ja alue
+Tilit
+Lisäasetukset
+Tallentimen malli, laiteohjelmisto ja tila yhdellä silmäyksellä
+Yhdistetyt kamerat: pää- ja alasuoratoiston tila ja videoasetukset
+Miten ja milloin kanavat tallennetaan ja mitä tapahtuu levyn täyttyessä
+Kiintolevyt, vapaa tila ja tallennettujen tallenteiden aikaväli
+Tallentimen osoite, portit ja aikapalvelin
+Kello, päivämäärän ja ajan muodot, kieli, kesäaika
+Tallentimen käyttäjät ja käyttöoikeusryhmät
+Kaikki tallentimelta luetut asetukset raakapuuna suodattimella ja viennillä
+Kyllä
+Ei
+Päällä
+Pois
+pois
+Laite
+Tila
+Ominaisuudet
+Tallentimen ilmoittama ohjelmistoversio
+Kamerat verkossa
+Yhdistetyt asiakkaat
+Tällä hetkellä tallentimella avoinna olevat istunnot (tämä mukaan lukien)
+Tallentimen ilmoittama raaka-arvo; yksikköä ei ole vahvistettu
+Hälytystulot / -lähdöt
+Äänitulot
+Kaksisuuntainen ääni
+Tila
+Resoluutio
+Pääsuoratoisto (tallennus)
+Alasuoratoisto (live-ruudukko)
+Ääni
+Kamera
+Kun levy on täynnä
+Tila
+OverWrite: vanhimmat tallenteet korvataan; muuten tallennus pysähtyy
+Vähäisen tilan hälytys
+Käytössä
+Hälytä alle (% vapaana)
+Tallennustila
+Esitallennus
+Tiedoston pituus
+Redundanssi
+Tallennusasetukset kameroittain. Viikkoaikataulu on kohdassa Lisäasetukset > Record.
+Levy
+Osio
+Rooli
+Koko
+Vapaana
+Vanhin tallenne
+Uusin tallenne
+Tallentaa nyt
+Varalevy
+OK
+Koot olettavat, että tallennin ilmoittaa megatavuja. Alustus ja osiointi eivät ole käytettävissä täällä.
+DHCP
+IP-osoite
+Aliverkon peite
+Yhdyskäytävä
+Isäntänimi
+Portit ja rajat
+Mediaportti (TCP)
+Portti, johon tämä sovellus yhdistää
+Web-portti (HTTP)
+SSL-portti
+UDP-portti
+Yhteyksiä enintään
+Siirtosuunnitelma
+Aikapalvelin (NTP)
+Palvelin
+Päivitysjakso (min)
+Aikavyöhyke
+Tallentimen ilmoittama raaka-arvo
+Kello
+Ero tähän tietokoneeseen (s)
+Tallentimen aika miinus tämän tietokoneen aika; aikajanan paikat käyttävät tallentimen aikaa
+Automaattinen aika (NTP)
+Muoto
+Päivämäärän muoto
+Päivämäärän erotin
+Ajan muoto
+Videomuoto
+Kesäaika
+Sääntö
+Käyttäjät
+Ryhmät
+Ryhmä
+Kuvaus
+Sisäänrakennettu
+Jaettu kirjautuminen
+Oikeudet
+Salasanoja ja niiden tiivisteitä ei koskaan lueta tähän sovellukseen.
+Asetukset
+Käynnistys
+Tilannekuvat
+Toistoasetukset
+Hälytysasetukset
+Ulkoasu
+Tietoja
+Mitä sovelluksen käynnistyessä tapahtuu ja mitä suoratoistoja käytetään
+Tallentimet ja tilit yhteystestillä
+Minne ja miten MP4-klipit tallennetaan
+Minne ja miten pysäytyskuvat tallennetaan
+Toistonäkymän oletusarvot
+Miten hälytyksistä ilmoitetaan
+Kieli ja kierto
+Asetustiedosto, yksityisyys ja nollaus
+Kun sovellus käynnistyy
+Odota: näytä live-näkymä ja yhdistä kameroihin vasta, kun painan Yhdistä
+Yhdistä kameroihin heti
+Avaa välilehti
+Ruudukon asettelu
+Viimeksi käytetty
+Tallennuspuu, hälytykset ja Tallennin-välilehti yhdistävät aina: vain videosuoratoistot odottavat.
+Videosuoratoistot live-ruudukossa
+Alasuoratoisto: pieni kuormitus, paras monelle kameralle (suositus)
+Pääsuoratoisto: täysi laatu, raskas verkolle ja suorittimelle
+Automaattinen: pääsuoratoisto 1×1-ruudukossa, muuten alasuoratoisto
+Venytä alasuoratoistot 16:9-kokoon kuten pääsuoratoisto
+Suurennettu ruutu (kaksoisnapsautus) vaihtaa aina pääsuoratoistoon. Muutokset tulevat voimaan seuraavassa yhteydessä.
+Lisää...
+Testaa yhteys
+Yhteystesti
+Testataan...
+Valitse ensin tallennin.
+Yhdistetty
+Salasanat tallennetaan asetustiedostoon selkokielisenä. Testi vain lukee: se kirjautuu, kysyy laitetiedot ja kellon ja katkaisee yhteyden.
+Yhdistä ja kirjaudu
+Lue laitetiedot
+Lue tallentimen kello
+Kirjaudu
+Kansio
+Vientikansio
+Tilannekuvien kansio
+Avaa kansio
+Oletus
+Vientiikkunan oletusarvot
+Tiedostonimi
+Nimimalli
+Esimerkki
+Jos tiedosto on olemassa
+Lisää numero nimeen (nimi_2)
+Korvaa vanha tiedosto
+Kysy minulta
+Käytettävissä olevat kentät
+Tiedostonimissä kielletyt merkit korvataan merkillä _.
+Tiedostomuoto
+JPEG-laatu
+häviötön, suuri
+pienempi
+Toistossa kuvan aika on tallentimen aika, live-näkymässä tämän tietokoneen aika.
+Mistä toisto alkaa
+Päivän uusimman tallenteen läheltä
+Tietty määrä minuutteja ennen nykyhetkeä
+Ohjaimet
+Oletusnopeus
+Hyppyaskel (nuolinäppäimet, -/+-painikkeet)
+Kun tallennin ilmoittaa liikkeestä tai muusta hälytyksestä
+Vilkuta kameran punaista kehystä
+Toista merkkiääni
+Kaikkien tallentimien hälytykset luetellaan oikeassa paneelissa; avaa tallenne kaksoisnapsauttamalla merkintää.
+Asetustiedosto
+Tallentimien salasanat tallennetaan tähän tiedostoon selkokielisenä (Linuxissa vain käyttäjäsi luettavissa). Pidä tiedosto poissa varmuuskopioista ja tietovarastoista.
+Nollaa
+Palauta asetukset oletuksiin
+Palautetaanko kaikki tämän välilehden asetukset oletuksiin? Tallentimet ja kamerat säilyvät.
+Vain luku -asiakas DVRIP / XMEye -tallentimille. Se ei koskaan muuta asetuksia, poista tallenteita tai alusta levyjä tallentimella.
+Tiedosto on olemassa
+Tiedosto on jo olemassa
+Korvaa
+Lisää numero
+Tilannekuva epäonnistui
+Yhdistä
+Katkaise yhteys
+Yhdistä kameroihin
+Pysäytä kaikki kameroiden suoratoistot
+Ei yhteyttä
+Vie MP4
+Ei vielä tallentimia. Lisää ensimmäinen nähdäksesi sen kamerat täällä.
+Lisää tallennin (Ctrl+N)
+Lisää uusi tallennin...
+Tallennin lisätty
+näytä kamera kaksoisnapsauttamalla sitä luettelossa
+Anna tallentimen osoite (IP tai isäntänimi) kuten virallisessa sovelluksessa. Oletusportti on 34567; käyttäjä on yleensä admin.
+Pysäytä vienti ensin painamalla Peruuta.
+Tallentimen kello
+Liike
+Ihminen
+Hälytys
+Ladataan...
+Teema
+Tumma
+Vaalea
+Automaattinen (järjestelmän mukaan)

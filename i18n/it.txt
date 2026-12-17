@@ -1,0 +1,301 @@
+Dal vivo
+Riproduzione
+Videoregistratori
+Allarmi
+Aggiungi videoregistratore...
+Modifica...
+Rimuovi
+Aggiorna
+Aggiungi tutti i canali alla vista
+Apri riproduzione
+Nome
+Indirizzo
+Porta
+Utente
+Password
+Salva
+Annulla
+Griglia
+Ronda
+Intervallo ronda (s)
+Visualizza
+Lingua
+Automatica
+Esci
+Pagina
+Pagina precedente
+Pagina successiva
+Istantanea
+Rimuovi dalla vista
+Ingrandisci / ripristina
+Rilascia qui una telecamera
+Fai doppio clic su un canale nell'elenco per aggiungerlo
+Connessione...
+Offline
+Riproduci
+Pausa
+Evento precedente
+Evento successivo
+Registrazione precedente
+Registrazione successiva
+Recente
+min fa
+Ingrandisci
+Riduci
+Giorno precedente
+Giorno successivo
+Velocità
+Canale
+Videoregistratore
+Nessuna registrazione in questo giorno
+Registrazione
+Evento (movimento)
+Vai a
+Fine della registrazione
+Salvato
+Ora
+Evento
+Ancora nessun allarme
+Doppio clic: apri riproduzione
+Ricerca...
+Spazio: pausa · Sinistra/Destra: 10 s (Maiusc: 1 min) · N/P: evento · rotellina: zoom
+Flusso principale (HD)
+Flusso secondario (SD)
+Nessun videoregistratore. Usa Videoregistratori > Aggiungi videoregistratore.
+Esporta clip...
+Esporta
+Chiudi
+Annullato
+Da (HH:MM:SS)
+A (HH:MM:SS)
+Includi audio
+Trasferimento rapido (più veloce del tempo reale se il collegamento lo consente)
+Il video viene copiato senza ricodifica; il taglio inizia al fotogramma chiave precedente l'ora di inizio.
+Usa HH:MM:SS
+La clip deve durare almeno 10 secondi
+La clip può durare al massimo 4 ore
+File
+Sfoglia...
+Modifica videoregistratore
+Aggiungi videoregistratore
+Rimuovi videoregistratore
+Aggiungi alla vista
+Nella vista dal vivo
+Doppio clic: aggiungi alla vista
+Trascina su un riquadro
+Riavvia l'applicazione per cambiare lingua.
+Schermo intero
+Allunga i flussi secondari a 16:9
+Mostra i flussi secondari 4:3 nella stessa forma 16:9 del flusso principale
+Gestisci videoregistratore
+Salva come JSON...
+Filtra...
+Impostazione
+Valore
+Copia
+Vista di sola lettura. Numeri di serie, indirizzi MAC e credenziali sono nascosti. Le impostazioni si modificano solo dal menu del videoregistratore o dall'app ufficiale.
+Modello
+Firmware
+Compilato
+Tempo di attività
+Canali
+Dischi
+Panoramica
+Impostazioni di registrazione
+Telecamere
+Archiviazione
+Rete
+Ora e regione
+Account
+Avanzate
+Modello, firmware e stato del videoregistratore a colpo d'occhio
+Telecamere collegate: stato e impostazioni video dei flussi principale e secondario
+Come e quando vengono registrati i canali e cosa succede quando il disco è pieno
+Dischi rigidi, spazio libero e intervallo di tempo delle registrazioni memorizzate
+Indirizzo, porte e server orario del videoregistratore
+Orologio, formati di data e ora, lingua, ora legale
+Utenti e gruppi di permessi del videoregistratore
+Tutte le impostazioni lette dal videoregistratore come albero grezzo, con filtro ed esportazione
+Sì
+No
+Attivo
+Disattivato
+disattivato
+Dispositivo
+Stato
+Funzionalità
+Versione del software riportata dal videoregistratore
+Telecamere online
+Client connessi
+Sessioni attualmente aperte sul videoregistratore (inclusa questa)
+Valore grezzo riportato dal videoregistratore; l'unità non è confermata
+Ingressi / uscite di allarme
+Ingressi audio
+Audio bidirezionale
+Stato
+Risoluzione
+Flusso principale (registrazione)
+Flusso secondario (griglia dal vivo)
+Audio
+Telecamera
+Quando il disco è pieno
+Modalità
+OverWrite: le registrazioni più vecchie vengono sostituite; altrimenti la registrazione si ferma
+Avviso di spazio insufficiente
+Abilitato
+Avvisa sotto (% libero)
+Modalità di registrazione
+Pre-registrazione
+Durata del file
+Ridondanza
+Impostazioni di registrazione per telecamera. La pianificazione settimanale è in Avanzate > Record.
+Disco
+Partizione
+Ruolo
+Dimensione
+Libero
+Registrazione più vecchia
+Registrazione più recente
+In registrazione ora
+Riserva
+OK
+Le dimensioni presuppongono che il videoregistratore riporti megabyte. Formattazione e partizionamento non sono disponibili qui.
+DHCP
+Indirizzo IP
+Subnet mask
+Gateway
+Nome host
+Porte e limiti
+Porta multimediale (TCP)
+La porta a cui si connette questa applicazione
+Porta web (HTTP)
+Porta SSL
+Porta UDP
+Connessioni max
+Piano di trasferimento
+Server orario (NTP)
+Server
+Periodo di aggiornamento (min)
+Fuso orario
+Valore grezzo riportato dal videoregistratore
+Orologio
+Differenza rispetto a questo computer (s)
+Ora del videoregistratore meno l'ora di questo computer; le posizioni della timeline usano l'ora del videoregistratore
+Ora automatica (NTP)
+Formato
+Formato data
+Separatore data
+Formato ora
+Formato video
+Ora legale
+Regola
+Utenti
+Gruppi
+Gruppo
+Descrizione
+Integrato
+Accesso condiviso
+Permessi
+Le password e i loro hash non vengono mai letti in questa applicazione.
+Impostazioni
+Avvio
+Istantanee
+Impostazioni di riproduzione
+Impostazioni degli allarmi
+Aspetto
+Informazioni
+Cosa succede all'avvio dell'applicazione e quali flussi vengono usati
+Videoregistratori e account, con test di connessione
+Dove e come vengono salvate le clip MP4
+Dove e come vengono salvate le immagini fisse
+Valori predefiniti della vista di riproduzione
+Come vengono segnalati gli allarmi
+Lingua e ronda
+File di configurazione, privacy e ripristino
+All'avvio dell'applicazione
+Attendi: mostra la vista dal vivo e collegati alle telecamere solo quando premo Connetti
+Collegati subito alle telecamere
+Apri scheda
+Layout della griglia
+Ultimo usato
+L'elenco dei videoregistratori, gli allarmi e la scheda Videoregistratore si connettono sempre: solo i flussi video attendono.
+Flussi video nella griglia dal vivo
+Flusso secondario: poco carico, ideale per molte telecamere (consigliato)
+Flusso principale: qualità piena, pesante per rete e CPU
+Automatico: flusso principale con griglia 1×1, secondario negli altri casi
+Allunga i flussi secondari a 16:9 come il principale
+Un riquadro ingrandito (doppio clic) passa sempre al flusso principale. Le modifiche valgono dalla prossima connessione.
+Aggiungi...
+Verifica connessione
+Test di connessione
+Verifica in corso...
+Seleziona prima un videoregistratore.
+Connesso
+Le password sono salvate in chiaro nel file di configurazione. Il test legge soltanto: effettua l'accesso, chiede le informazioni del dispositivo e l'ora, poi si disconnette.
+Connetti e accedi
+Leggi le informazioni del dispositivo
+Leggi l'orologio del videoregistratore
+Accedi
+Cartella
+Cartella di esportazione
+Cartella delle istantanee
+Apri cartella
+Predefinito
+Valori predefiniti della finestra di esportazione
+Nome file
+Modello del nome
+Esempio
+Se il file esiste
+Aggiungi un numero al nome (nome_2)
+Sovrascrivi il vecchio file
+Chiedimi
+Campi disponibili
+I caratteri non consentiti nei nomi dei file vengono sostituiti con _.
+Formato file
+Qualità JPEG
+senza perdita, grande
+più piccolo
+In riproduzione l'ora dell'immagine è quella del videoregistratore, nella vista dal vivo quella di questo computer.
+Dove inizia la riproduzione
+Vicino alla registrazione più recente del giorno
+Alcuni minuti prima di adesso
+Controlli
+Velocità predefinita
+Passo di salto (tasti freccia, pulsanti -/+)
+Quando un videoregistratore segnala movimento o un altro allarme
+Fai lampeggiare la cornice rossa della telecamera per
+Emetti un segnale acustico
+Gli allarmi di tutti i videoregistratori sono elencati nel pannello a destra; fai doppio clic su una voce per aprire la registrazione.
+File di configurazione
+Le password dei videoregistratori sono salvate in questo file in chiaro (leggibile solo dal tuo utente su Linux). Tieni il file fuori da backup e repository.
+Ripristina
+Ripristina le impostazioni predefinite
+Ripristinare tutte le impostazioni di questa scheda ai valori predefiniti? Videoregistratori e telecamere vengono mantenuti.
+Client di sola lettura per videoregistratori che usano DVRIP / XMEye. Non modifica mai impostazioni, non elimina registrazioni e non formatta dischi del videoregistratore.
+Il file esiste
+Il file esiste già
+Sovrascrivi
+Aggiungi un numero
+Istantanea non riuscita
+Connetti
+Disconnetti
+Connetti alle telecamere
+Ferma tutti i flussi delle telecamere
+Non connesso
+Esporta MP4
+Ancora nessun videoregistratore. Aggiungi il primo per vedere qui le sue telecamere.
+Aggiungi un videoregistratore (Ctrl+N)
+Aggiungi nuovo videoregistratore...
+Videoregistratore aggiunto
+fai doppio clic su una telecamera nell'elenco per mostrarla
+Inserisci l'indirizzo (IP o nome host) del videoregistratore come nell'app ufficiale. La porta predefinita è 34567; l'utente è di solito admin.
+Premi prima Annulla per fermare l'esportazione.
+Orologio del videoregistratore
+Movimento
+Persona
+Allarme
+Caricamento...
+Tema
+Scuro
+Chiaro
+Automatico (segue il sistema)

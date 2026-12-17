@@ -1,0 +1,301 @@
+Podgląd
+Odtwarzanie
+Rejestratory
+Alarmy
+Dodaj rejestrator...
+Edytuj...
+Usuń
+Odśwież
+Dodaj wszystkie kanały do widoku
+Odtwarzanie nagrań
+Nazwa
+Adres
+Port
+Użytkownik
+Hasło
+Zapisz
+Anuluj
+Siatka
+Patrol
+Czas patrolu (s)
+Widok
+Język
+Automatycznie
+Zakończ
+Strona
+Poprzednia strona
+Następna strona
+Zrzut obrazu
+Usuń z widoku
+Powiększ / przywróć
+Upuść tu kamerę
+Kliknij dwukrotnie kanał na liście, aby go dodać
+Łączenie...
+Brak połączenia
+Odtwarzaj
+Pauza
+Poprzednie zdarzenie
+Następne zdarzenie
+Poprzednie nagranie
+Następne nagranie
+Ostatnie
+min temu
+Przybliż
+Oddal
+Poprzedni dzień
+Następny dzień
+Prędkość
+Kanał
+Rejestrator
+Brak nagrań tego dnia
+Nagrywanie
+Zdarzenie (ruch)
+Przejdź do
+Koniec nagrania
+Zapisano
+Czas
+Zdarzenie
+Brak alarmów
+Dwuklik: odtwarzanie
+Przewijanie...
+Spacja: pauza · Lewo/Prawo: 10 s (Shift: 1 min) · N/P: zdarzenie · kółko: zoom
+Strumień główny (HD)
+Strumień dodatkowy (SD)
+Brak rejestratorów. Użyj Rejestratory > Dodaj.
+Eksport klipu...
+Eksport
+Zamknij
+Anulowano
+Od (GG:MM:SS)
+Do (GG:MM:SS)
+Z dźwiękiem
+Szybki transfer (szybciej niż w czasie rzeczywistym, jeśli łącze pozwala)
+Obraz jest kopiowany bez ponownego kodowania; cięcie zaczyna się od klatki kluczowej przed czasem początkowym.
+Użyj formatu GG:MM:SS
+Klip musi mieć co najmniej 10 sekund
+Klip może mieć najwyżej 4 godziny
+Plik
+Przeglądaj...
+Edytuj rejestrator
+Dodaj rejestrator
+Usunąć rejestrator
+Dodaj do widoku
+W widoku na żywo
+Dwuklik: dodaj do widoku
+Przeciągnij na kafel
+Uruchom aplikację ponownie, aby zmienić język.
+Pełny ekran
+Rozciągaj strumień dodatkowy do 16:9
+Pokazuje strumienie 4:3 w tym samym kształcie 16:9 co strumień główny
+Zarządzaj rejestratorem
+Zapisz jako JSON...
+Filtruj...
+Ustawienie
+Wartość
+Kopiuj
+Tylko podgląd. Numery seryjne, adresy MAC i dane logowania są ukryte. Ustawienia zmienisz w menu samego rejestratora lub w oficjalnej aplikacji.
+Model
+Oprogramowanie
+Zbudowano
+Czas pracy
+Kanały
+Dyski
+Przegląd
+Nagrywanie
+Kamery
+Dyski
+Sieć
+Czas i region
+Konta
+Zaawansowane
+Model, wersja oprogramowania i stan rejestratora w skrócie
+Podłączone kamery: stan oraz ustawienia obrazu strumienia głównego i dodatkowego
+Jak i kiedy nagrywane są kanały oraz co się dzieje, gdy dysk jest pełny
+Dyski twarde, wolne miejsce i zakres czasu zapisanych nagrań
+Adres, porty i serwer czasu rejestratora
+Zegar, formaty daty i czasu, język, czas letni
+Użytkownicy i grupy uprawnień rejestratora
+Wszystkie ustawienia odczytane z rejestratora jako surowe drzewo, z filtrem i eksportem
+Tak
+Nie
+Włączone
+Wyłączone
+wyłączony
+Urządzenie
+Stan
+Możliwości
+Wersja oprogramowania zgłaszana przez rejestrator
+Kamery online
+Połączeni klienci
+Sesje otwarte teraz na rejestratorze (łącznie z tą)
+Surowa wartość z rejestratora; jednostka niepotwierdzona
+Wejścia / wyjścia alarmowe
+Wejścia audio
+Dźwięk dwukierunkowy (wej./wyj.)
+Stan
+Rozdzielczość
+Strumień główny (nagrywanie)
+Strumień dodatkowy (siatka na żywo)
+Dźwięk
+Kamera
+Gdy dysk jest pełny
+Tryb
+OverWrite: najstarsze nagrania są nadpisywane; w przeciwnym razie nagrywanie się zatrzymuje
+Alert małej ilości miejsca
+Włączone
+Alert poniżej (% wolnego)
+Tryb nagrywania
+Przednagranie
+Długość pliku
+Redundancja
+Ustawienia nagrywania dla każdej kamery. Tygodniowy harmonogram jest w Zaawansowane > Record.
+Dysk
+Partycja
+Rola
+Rozmiar
+Wolne
+Najstarsze nagranie
+Najnowsze nagranie
+Zapis bieżący
+Zapasowa
+OK
+Rozmiary zakładają, że rejestrator podaje megabajty. Formatowanie i partycjonowanie nie są tu dostępne.
+DHCP
+Adres IP
+Maska podsieci
+Brama
+Nazwa hosta
+Porty i limity
+Port multimediów (TCP)
+Port, z którym łączy się ta aplikacja
+Port WWW (HTTP)
+Port SSL
+Port UDP
+Maks. połączeń
+Plan transferu
+Serwer czasu (NTP)
+Serwer
+Okres aktualizacji (min)
+Strefa czasowa
+Surowa wartość z rejestratora
+Zegar
+Różnica względem tego komputera (s)
+Czas rejestratora minus czas tego komputera; pozycje na osi czasu używają zegara rejestratora
+Czas automatyczny (NTP)
+Format
+Format daty
+Separator daty
+Format czasu
+Format wideo
+Czas letni
+Reguła
+Użytkownicy
+Grupy
+Grupa
+Opis
+Wbudowany
+Wspólne logowanie
+Uprawnienia
+Hasła ani ich skróty nigdy nie są wczytywane do tej aplikacji.
+Ustawienia
+Uruchamianie
+Zdjęcia
+Odtwarzanie
+Alarmy
+Wygląd
+O programie
+Co dzieje się po uruchomieniu aplikacji i jakie strumienie są używane
+Rejestratory i konta, z testem połączenia
+Gdzie i jak zapisywane są klipy MP4
+Gdzie i jak zapisywane są zdjęcia
+Wartości domyślne widoku odtwarzania
+Jak sygnalizowane są alarmy
+Język i patrol
+Plik konfiguracji, prywatność i reset
+Po uruchomieniu aplikacji
+Czekaj na mnie: pokaż podgląd i połącz z kamerami dopiero po naciśnięciu „Połącz”
+Połącz z kamerami od razu
+Otwórz zakładkę
+Układ siatki
+Ostatnio używany
+Lista rejestratorów, alarmy i zakładka Rejestrator łączą się zawsze: czeka tylko obraz z kamer.
+Strumienie wideo w siatce na żywo
+Strumień dodatkowy: małe obciążenie, najlepszy dla wielu kamer (zalecane)
+Strumień główny: pełna jakość, duże obciążenie sieci i procesora
+Automatycznie: strumień główny dla siatki 1×1, w pozostałych przypadkach dodatkowy
+Rozciągaj strumień dodatkowy do 16:9 jak główny
+Powiększony kafel (dwuklik) zawsze przełącza się na strumień główny. Zmiany obowiązują od następnego połączenia.
+Dodaj...
+Testuj połączenie
+Test połączenia
+Testowanie...
+Najpierw wybierz rejestrator.
+Połączono
+Hasła są zapisane w pliku konfiguracji jawnym tekstem. Test tylko odczytuje: loguje się, pyta o informacje o urządzeniu i zegar, po czym się rozłącza.
+Połączenie i logowanie
+Odczyt informacji o urządzeniu
+Odczyt zegara rejestratora
+Logowanie
+Folder
+Folder eksportu
+Folder zdjęć
+Otwórz folder
+Domyślny
+Domyślne ustawienia okna eksportu
+Nazwa pliku
+Szablon nazwy
+Przykład
+Jeśli plik istnieje
+Dodaj numer do nazwy (nazwa_2)
+Nadpisz stary plik
+Zapytaj mnie
+Dostępne pola
+Znaki niedozwolone w nazwach plików są zamieniane na _.
+Format pliku
+Jakość JPEG
+bezstratny, duży
+mniejszy
+W odtwarzaniu czas zdjęcia to czas rejestratora, w podglądzie na żywo czas tego komputera.
+Gdzie zaczyna się odtwarzanie
+Przy najnowszym nagraniu dnia
+Określona liczba minut przed teraz
+Sterowanie
+Domyślna prędkość
+Krok skoku (strzałki, przyciski -/+)
+Gdy rejestrator zgłasza ruch lub inny alarm
+Migaj czerwoną ramką kamery przez
+Odtwórz sygnał dźwiękowy
+Alarmy ze wszystkich rejestratorów są na liście po prawej; dwuklik otwiera nagranie.
+Plik konfiguracji
+Hasła rejestratorów są w tym pliku jawnym tekstem (w Linuksie czytelnym tylko dla Twojego użytkownika). Nie dodawaj go do kopii zapasowych ani repozytoriów.
+Reset
+Przywróć ustawienia domyślne
+Przywrócić domyślne wartości wszystkich ustawień na tej zakładce? Rejestratory i kamery zostają.
+Klient tylko do odczytu dla rejestratorów DVRIP / XMEye. Nigdy nie zmienia ustawień, nie usuwa nagrań ani nie formatuje dysków w rejestratorze.
+Plik istnieje
+Plik już istnieje
+Nadpisz
+Dodaj numer
+Nie udało się zapisać zdjęcia
+Połącz
+Rozłącz
+Połącz z kamerami
+Zatrzymaj wszystkie strumienie kamer
+Nie połączono
+Eksport MP4
+Brak rejestratorów. Dodaj pierwszy, aby zobaczyć tu jego kamery.
+Dodaj rejestrator (Ctrl+N)
+Dodaj nowy rejestrator...
+Dodano rejestrator
+kliknij dwukrotnie kamerę na liście, aby ją pokazać
+Podaj adres (IP lub nazwę) rejestratora, tak jak w oficjalnej aplikacji. Domyślny port to 34567, użytkownik to zwykle admin.
+Najpierw naciśnij Anuluj, aby zatrzymać eksport.
+Zegar rejestratora
+Ruch
+Człowiek
+Alarm
+Wczytywanie...
+Motyw
+Ciemny
+Jasny
+Automatyczny (zgodnie z systemem)

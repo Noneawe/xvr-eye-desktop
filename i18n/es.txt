@@ -1,0 +1,301 @@
+En vivo
+Reproducción
+Grabadores
+Alarmas
+Añadir grabador...
+Editar...
+Quitar
+Actualizar
+Añadir todos los canales a la vista
+Abrir reproducción
+Nombre
+Dirección
+Puerto
+Usuario
+Contraseña
+Guardar
+Cancelar
+Cuadrícula
+Ronda
+Intervalo de ronda (s)
+Ver
+Idioma
+Automático
+Salir
+Página
+Página anterior
+Página siguiente
+Captura
+Quitar de la vista
+Maximizar / restaurar
+Suelta aquí una cámara
+Haz doble clic en un canal de la lista para añadirlo
+Conectando...
+Sin conexión
+Reproducir
+Pausa
+Evento anterior
+Evento siguiente
+Grabación anterior
+Grabación siguiente
+Reciente
+min atrás
+Acercar
+Alejar
+Día anterior
+Día siguiente
+Velocidad
+Canal
+Grabador
+No hay grabaciones este día
+Grabación
+Evento (movimiento)
+Ir a
+Fin de la grabación
+Guardado
+Hora
+Evento
+Aún no hay alarmas
+Doble clic: abrir reproducción
+Buscando...
+Espacio: pausa · Izquierda/Derecha: 10 s (Mayús: 1 min) · N/P: evento · rueda: zoom
+Flujo principal (HD)
+Flujo secundario (SD)
+No hay grabadores. Usa Grabadores > Añadir grabador.
+Exportar clip...
+Exportar
+Cerrar
+Cancelado
+Desde (HH:MM:SS)
+Hasta (HH:MM:SS)
+Incluir audio
+Transferencia rápida (más rápida que el tiempo real si la conexión lo permite)
+El vídeo se copia sin recodificar; el corte empieza en el fotograma clave anterior a la hora de inicio.
+Usa HH:MM:SS
+El clip debe durar al menos 10 segundos
+El clip puede durar como máximo 4 horas
+Archivo
+Examinar...
+Editar grabador
+Añadir grabador
+Quitar grabador
+Añadir a la vista
+En la vista en vivo
+Doble clic: añadir a la vista
+Arrastra a un recuadro
+Reinicia la aplicación para cambiar el idioma.
+Pantalla completa
+Estirar los flujos secundarios a 16:9
+Muestra los flujos secundarios 4:3 con la misma forma 16:9 que el flujo principal
+Gestionar grabador
+Guardar como JSON...
+Filtrar...
+Ajuste
+Valor
+Copiar
+Vista de solo lectura. Los números de serie, las direcciones MAC y las credenciales están ocultos. Los ajustes solo se cambian en el menú del propio grabador o en la aplicación oficial.
+Modelo
+Firmware
+Compilado
+Tiempo de actividad
+Canales
+Discos
+Resumen
+Configuración de grabación
+Cámaras
+Almacenamiento
+Red
+Hora y región
+Cuentas
+Avanzado
+Modelo, firmware y estado del grabador de un vistazo
+Cámaras conectadas: estado y ajustes de vídeo de los flujos principal y secundario
+Cómo y cuándo se graban los canales, y qué ocurre cuando el disco se llena
+Discos duros, espacio libre y rango de tiempo de las grabaciones almacenadas
+Dirección, puertos y servidor horario del grabador
+Reloj, formatos de fecha y hora, idioma, horario de verano
+Usuarios y grupos de permisos del grabador
+Todos los ajustes leídos del grabador como árbol sin procesar, con filtro y exportación
+Sí
+No
+Activado
+Desactivado
+desactivado
+Dispositivo
+Estado
+Capacidades
+Versión de software informada por el grabador
+Cámaras en línea
+Clientes conectados
+Sesiones abiertas ahora en el grabador (incluida esta)
+Valor sin procesar informado por el grabador; la unidad no está confirmada
+Entradas / salidas de alarma
+Entradas de audio
+Audio bidireccional
+Estado
+Resolución
+Flujo principal (grabación)
+Flujo secundario (cuadrícula en vivo)
+Audio
+Cámara
+Cuando el disco está lleno
+Modo
+OverWrite: se sustituyen las grabaciones más antiguas; si no, la grabación se detiene
+Alerta de poco espacio
+Activado
+Avisar por debajo de (% libre)
+Modo de grabación
+Pregrabación
+Duración del archivo
+Redundancia
+Ajustes de grabación por cámara. El horario semanal está en Avanzado > Record.
+Disco
+Partición
+Función
+Tamaño
+Libre
+Grabación más antigua
+Grabación más reciente
+Grabando ahora
+Reserva
+OK
+Los tamaños suponen que el grabador informa en megabytes. Aquí no se puede formatear ni particionar.
+DHCP
+Dirección IP
+Máscara de subred
+Puerta de enlace
+Nombre de host
+Puertos y límites
+Puerto de medios (TCP)
+El puerto al que se conecta esta aplicación
+Puerto web (HTTP)
+Puerto SSL
+Puerto UDP
+Conexiones máx.
+Plan de transferencia
+Servidor horario (NTP)
+Servidor
+Periodo de actualización (min)
+Zona horaria
+Valor sin procesar informado por el grabador
+Reloj
+Diferencia con este equipo (s)
+Hora del grabador menos la hora de este equipo; las posiciones de la línea de tiempo usan la hora del grabador
+Hora automática (NTP)
+Formato
+Formato de fecha
+Separador de fecha
+Formato de hora
+Formato de vídeo
+Horario de verano
+Regla
+Usuarios
+Grupos
+Grupo
+Descripción
+Integrado
+Inicio de sesión compartido
+Permisos
+Las contraseñas y sus hashes nunca se leen en esta aplicación.
+Ajustes
+Inicio
+Capturas
+Ajustes de reproducción
+Ajustes de alarmas
+Apariencia
+Acerca de
+Qué ocurre al iniciar la aplicación y qué flujos se usan
+Grabadores y cuentas, con prueba de conexión
+Dónde y cómo se guardan los clips MP4
+Dónde y cómo se guardan las imágenes fijas
+Valores predeterminados de la vista de reproducción
+Cómo se señalan las alarmas
+Idioma y ronda
+Archivo de configuración, privacidad y restablecimiento
+Al iniciar la aplicación
+Esperar: mostrar la vista en vivo y conectar con las cámaras solo al pulsar Conectar
+Conectar con las cámaras de inmediato
+Abrir pestaña
+Disposición de la cuadrícula
+Último usado
+El árbol de grabadores, las alarmas y la pestaña Grabador siempre se conectan: solo esperan los flujos de vídeo.
+Flujos de vídeo en la cuadrícula en vivo
+Flujo secundario: poca carga, ideal para muchas cámaras (recomendado)
+Flujo principal: calidad completa, pesado para la red y la CPU
+Automático: flujo principal en cuadrícula 1×1, secundario en otro caso
+Estirar los flujos secundarios a 16:9 como el principal
+Un recuadro maximizado (doble clic) siempre cambia al flujo principal. Los cambios se aplican en la siguiente conexión.
+Añadir...
+Probar conexión
+Prueba de conexión
+Probando...
+Selecciona primero un grabador.
+Conectado
+Las contraseñas se guardan en texto plano en el archivo de configuración. La prueba solo lee: inicia sesión, pide la información del dispositivo y la hora, y se desconecta.
+Conectar e iniciar sesión
+Leer información del dispositivo
+Leer el reloj del grabador
+Iniciar sesión
+Carpeta
+Carpeta de exportación
+Carpeta de capturas
+Abrir carpeta
+Predeterminado
+Valores predeterminados de la ventana de exportación
+Nombre de archivo
+Plantilla de nombre
+Ejemplo
+Si el archivo existe
+Añadir un número al nombre (nombre_2)
+Sobrescribir el archivo anterior
+Preguntarme
+Campos disponibles
+Los caracteres no permitidos en nombres de archivo se sustituyen por _.
+Formato de archivo
+Calidad JPEG
+sin pérdida, grande
+más pequeño
+En la reproducción la hora de la imagen es la del grabador; en la vista en vivo, la de este equipo.
+Dónde empieza la reproducción
+Cerca de la grabación más reciente del día
+Unos minutos antes de ahora
+Controles
+Velocidad predeterminada
+Salto (teclas de flecha, botones -/+)
+Cuando un grabador informa de movimiento u otra alarma
+Hacer parpadear el marco rojo de la cámara durante
+Emitir un pitido
+Las alarmas de todos los grabadores se listan en el panel de la derecha; haz doble clic en una entrada para abrir la grabación.
+Archivo de configuración
+Las contraseñas de los grabadores se guardan en este archivo en texto plano (legible solo por tu usuario en Linux). Mantén el archivo fuera de copias de seguridad y repositorios.
+Restablecer
+Restablecer ajustes predeterminados
+¿Restablecer todos los ajustes de esta pestaña a sus valores predeterminados? Los grabadores y las cámaras se conservan.
+Cliente de solo lectura para grabadores que hablan DVRIP / XMEye. Nunca cambia ajustes, borra grabaciones ni formatea discos del grabador.
+El archivo existe
+El archivo ya existe
+Sobrescribir
+Añadir un número
+Error en la captura
+Conectar
+Desconectar
+Conectar con las cámaras
+Detener todos los flujos de cámara
+Sin conexión
+Exportar MP4
+Aún no hay grabadores. Añade el primero para ver aquí sus cámaras.
+Añadir un grabador (Ctrl+N)
+Añadir nuevo grabador...
+Grabador añadido
+haz doble clic en una cámara de la lista para mostrarla
+Introduce la dirección (IP o nombre de host) del grabador como en la aplicación oficial. El puerto predeterminado es 34567; el usuario suele ser admin.
+Pulsa Cancelar para detener primero la exportación.
+Reloj del grabador
+Movimiento
+Persona
+Alarma
+Cargando...
+Tema
+Oscuro
+Claro
+Automático (según el sistema)

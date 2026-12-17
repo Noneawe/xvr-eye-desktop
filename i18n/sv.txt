@@ -1,0 +1,301 @@
+Live
+Uppspelning
+Inspelare
+Larm
+Lägg till inspelare...
+Redigera...
+Ta bort
+Uppdatera
+Lägg till alla kanaler i vyn
+Öppna uppspelning
+Namn
+Adress
+Port
+Användare
+Lösenord
+Spara
+Avbryt
+Rutnät
+Rondering
+Ronderingsintervall (s)
+Visa
+Språk
+Automatiskt
+Avsluta
+Sida
+Föregående sida
+Nästa sida
+Ögonblicksbild
+Ta bort från vyn
+Maximera / återställ
+Släpp en kamera här
+Dubbelklicka på en kanal i listan för att lägga till den
+Ansluter...
+Offline
+Spela
+Paus
+Föregående händelse
+Nästa händelse
+Föregående inspelning
+Nästa inspelning
+Senaste
+min sedan
+Zooma in
+Zooma ut
+Föregående dag
+Nästa dag
+Hastighet
+Kanal
+Inspelare
+Inga inspelningar denna dag
+Inspelning
+Händelse (rörelse)
+Gå till
+Slut på inspelningen
+Sparad
+Tid
+Händelse
+Inga larm ännu
+Dubbelklick: öppna uppspelning
+Söker...
+Mellanslag: paus · Vänster/Höger: 10 s (Skift: 1 min) · N/P: händelse · hjul: zoom
+Huvudström (HD)
+Delström (SD)
+Inga inspelare. Använd Inspelare > Lägg till inspelare.
+Exportera klipp...
+Exportera
+Stäng
+Avbruten
+Från (HH:MM:SS)
+Till (HH:MM:SS)
+Ta med ljud
+Snabböverföring (snabbare än realtid när länken tillåter)
+Videon kopieras utan omkodning; klippet börjar vid nyckelbilden före starttiden.
+Använd HH:MM:SS
+Klippet måste vara minst 10 sekunder långt
+Klippet får vara högst 4 timmar långt
+Fil
+Bläddra...
+Redigera inspelare
+Lägg till inspelare
+Ta bort inspelare
+Lägg till i vyn
+I livevyn
+Dubbelklick: lägg till i vyn
+Dra till en ruta
+Starta om programmet för att byta språk.
+Helskärm
+Sträck ut delströmmar till 16:9
+Visar 4:3-delströmmar i samma 16:9-format som huvudströmmen
+Hantera inspelare
+Spara som JSON...
+Filtrera...
+Inställning
+Värde
+Kopiera
+Skrivskyddad vy. Serienummer, MAC-adresser och inloggningsuppgifter är dolda. Inställningar kan bara ändras i inspelarens egen meny eller i den officiella appen.
+Modell
+Firmware
+Byggd
+Drifttid
+Kanaler
+Hårddiskar
+Översikt
+Inspelningsinställningar
+Kameror
+Lagring
+Nätverk
+Tid och region
+Konton
+Avancerat
+Inspelarens modell, firmware och status i korthet
+Anslutna kameror: status och videoinställningar för huvud- och delström
+Hur och när kanaler spelas in, och vad som händer när disken är full
+Hårddiskar, ledigt utrymme och tidsintervall för lagrade inspelningar
+Inspelarens adress, portar och tidsserver
+Klocka, datum- och tidsformat, språk, sommartid
+Inspelarens användare och behörighetsgrupper
+Alla inställningar lästa från inspelaren som ett råträd, med filter och export
+Ja
+Nej
+På
+Av
+av
+Enhet
+Tillstånd
+Funktioner
+Programvaruversion rapporterad av inspelaren
+Kameror online
+Anslutna klienter
+Sessioner som just nu är öppna på inspelaren (inklusive denna)
+Råvärde rapporterat av inspelaren; enheten är inte bekräftad
+Larmingångar / -utgångar
+Ljudingångar
+Tvåvägsljud
+Status
+Upplösning
+Huvudström (inspelning)
+Delström (livenät)
+Ljud
+Kamera
+När disken är full
+Läge
+OverWrite: de äldsta inspelningarna ersätts; annars stoppas inspelningen
+Varning för lågt utrymme
+Aktiverad
+Varna under (% ledigt)
+Inspelningsläge
+Förinspelning
+Fillängd
+Redundans
+Inspelningsinställningar per kamera. Veckoschemat finns under Avancerat > Record.
+Disk
+Partition
+Roll
+Storlek
+Ledigt
+Äldsta inspelning
+Nyaste inspelning
+Spelar in nu
+Reserv
+OK
+Storlekar förutsätter att inspelaren rapporterar megabyte. Formatering och partitionering är inte tillgängliga här.
+DHCP
+IP-adress
+Nätmask
+Gateway
+Värdnamn
+Portar och gränser
+Mediaport (TCP)
+Porten som det här programmet ansluter till
+Webbport (HTTP)
+SSL-port
+UDP-port
+Max anslutningar
+Överföringsplan
+Tidsserver (NTP)
+Server
+Uppdateringsperiod (min)
+Tidszon
+Råvärde rapporterat av inspelaren
+Klocka
+Skillnad mot den här datorn (s)
+Inspelarens tid minus den här datorns tid; positioner på tidslinjen använder inspelarens tid
+Automatisk tid (NTP)
+Format
+Datumformat
+Datumavgränsare
+Tidsformat
+Videoformat
+Sommartid
+Regel
+Användare
+Grupper
+Grupp
+Beskrivning
+Inbyggd
+Delad inloggning
+Behörigheter
+Lösenord och deras hashar läses aldrig in i det här programmet.
+Inställningar
+Start
+Ögonblicksbilder
+Uppspelningsinställningar
+Larminställningar
+Utseende
+Om
+Vad som händer när programmet startar och vilka strömmar som används
+Inspelare och konton, med anslutningstest
+Var och hur MP4-klipp sparas
+Var och hur stillbilder sparas
+Standardvärden för uppspelningsvyn
+Hur larm signaleras
+Språk och rondering
+Konfigurationsfil, integritet och återställning
+När programmet startar
+Vänta: visa livevyn och anslut till kamerorna först när jag trycker på Anslut
+Anslut till kamerorna direkt
+Öppna flik
+Rutnätslayout
+Senast använd
+Inspelarträdet, larmen och fliken Inspelare ansluter alltid: bara videoströmmarna väntar.
+Videoströmmar i livenätet
+Delström: låg belastning, bäst för många kameror (rekommenderas)
+Huvudström: full kvalitet, tung för nätverk och processor
+Automatiskt: huvudström för 1×1-rutnät, annars delström
+Sträck ut delströmmar till 16:9 som huvudströmmen
+En maximerad ruta (dubbelklick) växlar alltid till huvudströmmen. Ändringar gäller vid nästa anslutning.
+Lägg till...
+Testa anslutning
+Anslutningstest
+Testar...
+Välj en inspelare först.
+Ansluten
+Lösenord lagras i klartext i konfigurationsfilen. Testet läser bara: det loggar in, frågar efter enhetsinformation och klockan och kopplar sedan från.
+Anslut och logga in
+Läs enhetsinformation
+Läs inspelarens klocka
+Logga in
+Mapp
+Exportmapp
+Mapp för ögonblicksbilder
+Öppna mapp
+Standard
+Standardvärden för exportfönstret
+Filnamn
+Namnmall
+Exempel
+Om filen finns
+Lägg till ett nummer i namnet (namn_2)
+Skriv över den gamla filen
+Fråga mig
+Tillgängliga fält
+Tecken som inte är tillåtna i filnamn ersätts med _.
+Filformat
+JPEG-kvalitet
+förlustfri, stor
+mindre
+Vid uppspelning är bildens tid inspelarens tid, i livevyn den här datorns tid.
+Var uppspelningen börjar
+Nära dagens nyaste inspelning
+Ett antal minuter före nu
+Kontroller
+Standardhastighet
+Hoppsteg (piltangenter, -/+-knappar)
+När en inspelare rapporterar rörelse eller annat larm
+Blinka kamerans röda ram i
+Spela ett pip
+Larm från alla inspelare listas i panelen till höger; dubbelklicka på en post för att öppna inspelningen.
+Konfigurationsfil
+Inspelarnas lösenord lagras i den här filen i klartext (läsbar endast för din användare i Linux). Håll filen utanför säkerhetskopior och arkiv.
+Återställ
+Återställ inställningar till standard
+Återställa alla inställningar på den här fliken till standard? Inspelare och kameror behålls.
+Skrivskyddad klient för inspelare som talar DVRIP / XMEye. Den ändrar aldrig inställningar, raderar inga inspelningar och formaterar inga diskar på inspelaren.
+Filen finns
+Filen finns redan
+Skriv över
+Lägg till ett nummer
+Ögonblicksbilden misslyckades
+Anslut
+Koppla från
+Anslut till kamerorna
+Stoppa alla kameraströmmar
+Inte ansluten
+Exportera MP4
+Inga inspelare ännu. Lägg till den första för att se dess kameror här.
+Lägg till en inspelare (Ctrl+N)
+Lägg till ny inspelare...
+Inspelare tillagd
+dubbelklicka på en kamera i listan för att visa den
+Ange inspelarens adress (IP eller värdnamn) som i den officiella appen. Standardporten är 34567; användaren är oftast admin.
+Tryck på Avbryt för att stoppa exporten först.
+Inspelarens klocka
+Rörelse
+Människa
+Larm
+Läser in...
+Tema
+Mörkt
+Ljust
+Automatiskt (följer systemet)

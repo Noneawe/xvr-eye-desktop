@@ -1,0 +1,301 @@
+Direct
+Lecture
+Enregistreurs
+Alarmes
+Ajouter un enregistreur...
+Modifier...
+Supprimer
+Actualiser
+Ajouter tous les canaux à la vue
+Ouvrir la lecture
+Nom
+Adresse
+Port
+Utilisateur
+Mot de passe
+Enregistrer
+Annuler
+Grille
+Ronde
+Intervalle de ronde (s)
+Affichage
+Langue
+Automatique
+Quitter
+Page
+Page précédente
+Page suivante
+Capture
+Retirer de la vue
+Agrandir / restaurer
+Déposez une caméra ici
+Double-cliquez sur un canal de la liste pour l'ajouter
+Connexion...
+Hors ligne
+Lire
+Pause
+Événement précédent
+Événement suivant
+Enregistrement précédent
+Enregistrement suivant
+Récent
+min plus tôt
+Zoom avant
+Zoom arrière
+Jour précédent
+Jour suivant
+Vitesse
+Canal
+Enregistreur
+Aucun enregistrement ce jour-là
+Enregistrement
+Événement (mouvement)
+Aller à
+Fin de l'enregistrement
+Enregistré
+Heure
+Événement
+Aucune alarme pour l'instant
+Double-clic : ouvrir la lecture
+Recherche...
+Espace : pause · Gauche/Droite : 10 s (Maj : 1 min) · N/P : événement · molette : zoom
+Flux principal (HD)
+Flux secondaire (SD)
+Aucun enregistreur. Utilisez Enregistreurs > Ajouter un enregistreur.
+Exporter le clip...
+Exporter
+Fermer
+Annulé
+De (HH:MM:SS)
+À (HH:MM:SS)
+Inclure l'audio
+Transfert rapide (plus rapide que le temps réel si la liaison le permet)
+La vidéo est copiée sans ré-encodage ; la coupe commence à l'image clé précédant l'heure de début.
+Utilisez HH:MM:SS
+Le clip doit durer au moins 10 secondes
+Le clip peut durer 4 heures au maximum
+Fichier
+Parcourir...
+Modifier l'enregistreur
+Ajouter un enregistreur
+Supprimer l'enregistreur
+Ajouter à la vue
+Dans la vue en direct
+Double-clic : ajouter à la vue
+Glisser vers une vignette
+Redémarrez l'application pour changer de langue.
+Plein écran
+Étirer les flux secondaires en 16:9
+Affiche les flux secondaires 4:3 dans le même format 16:9 que le flux principal
+Gérer l'enregistreur
+Enregistrer en JSON...
+Filtrer...
+Paramètre
+Valeur
+Copier
+Vue en lecture seule. Les numéros de série, adresses MAC et identifiants sont masqués. Les paramètres ne se modifient que dans le menu de l'enregistreur ou l'application officielle.
+Modèle
+Micrologiciel
+Compilé
+Durée de fonctionnement
+Canaux
+Disques
+Aperçu
+Configuration de l'enregistrement
+Caméras
+Stockage
+Réseau
+Heure et région
+Comptes
+Avancé
+Modèle, micrologiciel et état de l'enregistreur en un coup d'œil
+Caméras connectées : état et paramètres vidéo des flux principal et secondaire
+Comment et quand les canaux sont enregistrés, et ce qui se passe quand le disque est plein
+Disques durs, espace libre et plage de temps des enregistrements stockés
+Adresse, ports et serveur de temps de l'enregistreur
+Horloge, formats de date et d'heure, langue, heure d'été
+Utilisateurs et groupes de permissions de l'enregistreur
+Tous les paramètres lus sur l'enregistreur sous forme d'arbre brut, avec filtre et export
+Oui
+Non
+Activé
+Désactivé
+désactivé
+Appareil
+État
+Capacités
+Version logicielle indiquée par l'enregistreur
+Caméras en ligne
+Clients connectés
+Sessions actuellement ouvertes sur l'enregistreur (celle-ci comprise)
+Valeur brute indiquée par l'enregistreur ; l'unité n'est pas confirmée
+Entrées / sorties d'alarme
+Entrées audio
+Audio bidirectionnel
+Statut
+Résolution
+Flux principal (enregistrement)
+Flux secondaire (grille en direct)
+Audio
+Caméra
+Quand le disque est plein
+Mode
+OverWrite : les plus anciens enregistrements sont remplacés ; sinon l'enregistrement s'arrête
+Alerte d'espace faible
+Activé
+Alerter sous (% libre)
+Mode d'enregistrement
+Pré-enregistrement
+Durée des fichiers
+Redondance
+Paramètres d'enregistrement par caméra. Le planning hebdomadaire se trouve sous Avancé > Record.
+Disque
+Partition
+Rôle
+Taille
+Libre
+Enregistrement le plus ancien
+Enregistrement le plus récent
+Enregistre actuellement
+Secours
+OK
+Les tailles supposent que l'enregistreur indique des mégaoctets. Le formatage et le partitionnement ne sont pas disponibles ici.
+DHCP
+Adresse IP
+Masque de sous-réseau
+Passerelle
+Nom d'hôte
+Ports et limites
+Port média (TCP)
+Le port auquel cette application se connecte
+Port web (HTTP)
+Port SSL
+Port UDP
+Connexions max.
+Plan de transfert
+Serveur de temps (NTP)
+Serveur
+Période de mise à jour (min)
+Fuseau horaire
+Valeur brute indiquée par l'enregistreur
+Horloge
+Écart avec cet ordinateur (s)
+Heure de l'enregistreur moins l'heure de cet ordinateur ; les positions de la chronologie utilisent l'heure de l'enregistreur
+Heure automatique (NTP)
+Format
+Format de date
+Séparateur de date
+Format d'heure
+Format vidéo
+Heure d'été
+Règle
+Utilisateurs
+Groupes
+Groupe
+Description
+Intégré
+Connexion partagée
+Permissions
+Les mots de passe et leurs empreintes ne sont jamais lus dans cette application.
+Paramètres
+Démarrage
+Captures
+Paramètres de lecture
+Paramètres d'alarme
+Apparence
+À propos
+Ce qui se passe au démarrage de l'application et quels flux sont utilisés
+Enregistreurs et comptes, avec test de connexion
+Où et comment les clips MP4 sont enregistrés
+Où et comment les images fixes sont enregistrées
+Valeurs par défaut de la vue de lecture
+Comment les alarmes sont signalées
+Langue et ronde
+Fichier de configuration, confidentialité et réinitialisation
+Au démarrage de l'application
+Attendre : afficher la vue en direct et ne se connecter aux caméras que lorsque j'appuie sur Connecter
+Se connecter aux caméras immédiatement
+Ouvrir l'onglet
+Disposition de la grille
+Dernier utilisé
+L'arbre des enregistreurs, les alarmes et l'onglet Enregistreur se connectent toujours : seuls les flux vidéo attendent.
+Flux vidéo de la grille en direct
+Flux secondaire : faible charge, idéal pour de nombreuses caméras (recommandé)
+Flux principal : pleine qualité, lourd pour le réseau et le processeur
+Automatique : flux principal pour une grille 1×1, flux secondaire sinon
+Étirer les flux secondaires en 16:9 comme le flux principal
+Une vignette agrandie (double-clic) passe toujours au flux principal. Les changements s'appliquent à la prochaine connexion.
+Ajouter...
+Tester la connexion
+Test de connexion
+Test en cours...
+Sélectionnez d'abord un enregistreur.
+Connecté
+Les mots de passe sont stockés en clair dans le fichier de configuration. Le test lit seulement : il se connecte, demande les informations de l'appareil et l'heure, puis se déconnecte.
+Se connecter
+Lire les informations de l'appareil
+Lire l'horloge de l'enregistreur
+Connexion
+Dossier
+Dossier d'export
+Dossier des captures
+Ouvrir le dossier
+Par défaut
+Valeurs par défaut de la fenêtre d'export
+Nom de fichier
+Modèle de nom
+Exemple
+Si le fichier existe
+Ajouter un numéro au nom (nom_2)
+Écraser l'ancien fichier
+Me demander
+Champs disponibles
+Les caractères interdits dans les noms de fichiers sont remplacés par _.
+Format de fichier
+Qualité JPEG
+sans perte, volumineux
+plus petit
+En lecture, l'heure de l'image est celle de l'enregistreur ; en direct, celle de cet ordinateur.
+Où commence la lecture
+Près de l'enregistrement le plus récent du jour
+Quelques minutes avant maintenant
+Commandes
+Vitesse par défaut
+Pas de saut (touches fléchées, boutons -/+)
+Quand un enregistreur signale un mouvement ou une autre alarme
+Faire clignoter le cadre rouge de la caméra pendant
+Émettre un bip
+Les alarmes de tous les enregistreurs sont listées dans le panneau de droite ; double-cliquez sur une entrée pour ouvrir l'enregistrement.
+Fichier de configuration
+Les mots de passe des enregistreurs sont stockés en clair dans ce fichier (lisible uniquement par votre utilisateur sous Linux). Gardez-le hors des sauvegardes et des dépôts.
+Réinitialiser
+Rétablir les paramètres par défaut
+Rétablir tous les paramètres de cet onglet par défaut ? Les enregistreurs et les caméras sont conservés.
+Client en lecture seule pour les enregistreurs parlant DVRIP / XMEye. Il ne modifie jamais les paramètres, ne supprime pas d'enregistrements et ne formate pas les disques de l'enregistreur.
+Le fichier existe
+Le fichier existe déjà
+Écraser
+Ajouter un numéro
+Échec de la capture
+Connecter
+Déconnecter
+Se connecter aux caméras
+Arrêter tous les flux des caméras
+Non connecté
+Exporter en MP4
+Aucun enregistreur pour l'instant. Ajoutez le premier pour voir ses caméras ici.
+Ajouter un enregistreur (Ctrl+N)
+Ajouter un nouvel enregistreur...
+Enregistreur ajouté
+double-cliquez sur une caméra de la liste pour l'afficher
+Saisissez l'adresse (IP ou nom d'hôte) de l'enregistreur comme dans l'application officielle. Le port par défaut est 34567 ; l'utilisateur est généralement admin.
+Appuyez d'abord sur Annuler pour arrêter l'export.
+Horloge de l'enregistreur
+Mouvement
+Humain
+Alarme
+Chargement...
+Thème
+Sombre
+Clair
+Automatique (suit le système)

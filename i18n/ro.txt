@@ -1,0 +1,301 @@
+Live
+Redare
+Recordere
+Alarme
+Adaugă recorder...
+Editează...
+Elimină
+Reîmprospătează
+Adaugă toate canalele în vizualizare
+Deschide redarea
+Nume
+Adresă
+Port
+Utilizator
+Parolă
+Salvează
+Anulează
+Grilă
+Tur
+Interval tur (s)
+Vizualizare
+Limbă
+Automat
+Ieșire
+Pagină
+Pagina anterioară
+Pagina următoare
+Captură
+Elimină din vizualizare
+Maximizează / restaurează
+Plasează aici o cameră
+Fă dublu clic pe un canal din listă pentru a-l adăuga
+Se conectează...
+Offline
+Redă
+Pauză
+Evenimentul anterior
+Evenimentul următor
+Înregistrarea anterioară
+Înregistrarea următoare
+Recent
+min în urmă
+Mărește
+Micșorează
+Ziua anterioară
+Ziua următoare
+Viteză
+Canal
+Recorder
+Nicio înregistrare în această zi
+Înregistrare
+Eveniment (mișcare)
+Salt la
+Sfârșitul înregistrării
+Salvat
+Oră
+Eveniment
+Încă nu există alarme
+Dublu clic: deschide redarea
+Se caută...
+Spațiu: pauză · Stânga/Dreapta: 10 s (Shift: 1 min) · N/P: eveniment · rotiță: zoom
+Flux principal (HD)
+Flux secundar (SD)
+Niciun recorder. Folosește Recordere > Adaugă recorder.
+Exportă clip...
+Exportă
+Închide
+Anulat
+De la (HH:MM:SS)
+Până la (HH:MM:SS)
+Include sunetul
+Transfer rapid (mai rapid decât timpul real, dacă legătura permite)
+Videoul este copiat fără recodificare; tăierea începe de la cadrul cheie dinaintea orei de început.
+Folosește HH:MM:SS
+Clipul trebuie să aibă cel puțin 10 secunde
+Clipul poate avea cel mult 4 ore
+Fișier
+Răsfoiește...
+Editează recorderul
+Adaugă recorder
+Elimină recorderul
+Adaugă în vizualizare
+În vizualizarea live
+Dublu clic: adaugă în vizualizare
+Trage pe o casetă
+Repornește aplicația pentru a schimba limba.
+Ecran complet
+Întinde fluxurile secundare la 16:9
+Afișează fluxurile secundare 4:3 în aceeași formă 16:9 ca fluxul principal
+Administrează recorderul
+Salvează ca JSON...
+Filtrează...
+Setare
+Valoare
+Copiază
+Vizualizare doar pentru citire. Numerele de serie, adresele MAC și datele de autentificare sunt ascunse. Setările se pot modifica doar din meniul recorderului sau din aplicația oficială.
+Model
+Firmware
+Compilat
+Timp de funcționare
+Canale
+Discuri
+Prezentare generală
+Setări de înregistrare
+Camere
+Stocare
+Rețea
+Oră și regiune
+Conturi
+Avansat
+Modelul, firmware-ul și starea recorderului dintr-o privire
+Camere conectate: starea și setările video ale fluxurilor principal și secundar
+Cum și când sunt înregistrate canalele și ce se întâmplă când discul este plin
+Hard diskuri, spațiu liber și intervalul de timp al înregistrărilor stocate
+Adresa, porturile și serverul de timp ale recorderului
+Ceas, formate de dată și oră, limbă, ora de vară
+Utilizatorii și grupurile de permisiuni ale recorderului
+Toate setările citite de la recorder ca arbore brut, cu filtru și export
+Da
+Nu
+Pornit
+Oprit
+oprit
+Dispozitiv
+Stare
+Capabilități
+Versiunea software raportată de recorder
+Camere online
+Clienți conectați
+Sesiuni deschise acum pe recorder (inclusiv aceasta)
+Valoare brută raportată de recorder; unitatea nu este confirmată
+Intrări / ieșiri de alarmă
+Intrări audio
+Audio bidirecțional
+Stare
+Rezoluție
+Flux principal (înregistrare)
+Flux secundar (grilă live)
+Audio
+Cameră
+Când discul este plin
+Mod
+OverWrite: cele mai vechi înregistrări sunt înlocuite; altfel înregistrarea se oprește
+Alertă spațiu redus
+Activat
+Alertă sub (% liber)
+Mod de înregistrare
+Pre-înregistrare
+Durata fișierului
+Redundanță
+Setări de înregistrare pe cameră. Programul săptămânal se află la Avansat > Record.
+Disc
+Partiție
+Rol
+Dimensiune
+Liber
+Cea mai veche înregistrare
+Cea mai nouă înregistrare
+Înregistrează acum
+Rezervă
+OK
+Dimensiunile presupun că recorderul raportează în megabyți. Formatarea și partiționarea nu sunt disponibile aici.
+DHCP
+Adresă IP
+Mască de subrețea
+Gateway
+Nume gazdă
+Porturi și limite
+Port media (TCP)
+Portul la care se conectează această aplicație
+Port web (HTTP)
+Port SSL
+Port UDP
+Conexiuni max.
+Plan de transfer
+Server de timp (NTP)
+Server
+Perioadă de actualizare (min)
+Fus orar
+Valoare brută raportată de recorder
+Ceas
+Diferență față de acest calculator (s)
+Ora recorderului minus ora acestui calculator; pozițiile de pe axa timpului folosesc ora recorderului
+Oră automată (NTP)
+Format
+Format dată
+Separator dată
+Format oră
+Format video
+Ora de vară
+Regulă
+Utilizatori
+Grupuri
+Grup
+Descriere
+Integrat
+Autentificare partajată
+Permisiuni
+Parolele și hash-urile lor nu sunt citite niciodată în această aplicație.
+Setări
+Pornire
+Capturi
+Setări de redare
+Setări de alarmă
+Aspect
+Despre
+Ce se întâmplă la pornirea aplicației și ce fluxuri sunt folosite
+Recordere și conturi, cu test de conexiune
+Unde și cum sunt salvate clipurile MP4
+Unde și cum sunt salvate imaginile statice
+Valorile implicite ale vizualizării de redare
+Cum sunt semnalate alarmele
+Limbă și tur
+Fișier de configurare, confidențialitate și resetare
+La pornirea aplicației
+Așteaptă: arată vizualizarea live și conectează-te la camere doar când apăs pe Conectare
+Conectează-te la camere imediat
+Deschide fila
+Aranjarea grilei
+Ultima folosită
+Arborele recorderelor, alarmele și fila Recorder se conectează întotdeauna: doar fluxurile video așteaptă.
+Fluxuri video în grila live
+Flux secundar: încărcare mică, ideal pentru multe camere (recomandat)
+Flux principal: calitate maximă, solicitant pentru rețea și procesor
+Automat: flux principal pentru grila 1×1, flux secundar în rest
+Întinde fluxurile secundare la 16:9 ca fluxul principal
+O casetă maximizată (dublu clic) trece întotdeauna la fluxul principal. Modificările se aplică la următoarea conectare.
+Adaugă...
+Testează conexiunea
+Test de conexiune
+Se testează...
+Selectează mai întâi un recorder.
+Conectat
+Parolele sunt stocate în text simplu în fișierul de configurare. Testul doar citește: se autentifică, cere informațiile dispozitivului și ceasul, apoi se deconectează.
+Conectare și autentificare
+Citește informațiile dispozitivului
+Citește ceasul recorderului
+Autentificare
+Dosar
+Dosar de export
+Dosar pentru capturi
+Deschide dosarul
+Implicit
+Valorile implicite ale ferestrei de export
+Nume fișier
+Șablon de nume
+Exemplu
+Dacă fișierul există
+Adaugă un număr la nume (nume_2)
+Suprascrie fișierul vechi
+Întreabă-mă
+Câmpuri disponibile
+Caracterele nepermise în numele fișierelor sunt înlocuite cu _.
+Format fișier
+Calitate JPEG
+fără pierderi, mare
+mai mic
+La redare, ora imaginii este ora recorderului; în vizualizarea live, ora acestui calculator.
+Unde începe redarea
+Aproape de cea mai nouă înregistrare a zilei
+Un număr de minute înainte de acum
+Controale
+Viteză implicită
+Pas de salt (tastele săgeți, butoanele -/+)
+Când un recorder raportează mișcare sau altă alarmă
+Clipește cadrul roșu al camerei timp de
+Redă un semnal sonor
+Alarmele de la toate recorderele sunt listate în panoul din dreapta; fă dublu clic pe o intrare pentru a deschide înregistrarea.
+Fișier de configurare
+Parolele recorderelor sunt stocate în acest fișier în text simplu (lizibil doar de utilizatorul tău pe Linux). Ține fișierul în afara copiilor de rezervă și a depozitelor.
+Resetare
+Resetează setările la valorile implicite
+Resetezi toate setările din această filă la valorile implicite? Recorderele și camerele sunt păstrate.
+Client doar pentru citire pentru recordere care folosesc DVRIP / XMEye. Nu modifică niciodată setări, nu șterge înregistrări și nu formatează discuri pe recorder.
+Fișierul există
+Fișierul există deja
+Suprascrie
+Adaugă un număr
+Captura a eșuat
+Conectare
+Deconectare
+Conectează-te la camere
+Oprește toate fluxurile camerelor
+Neconectat
+Exportă MP4
+Încă nu există recordere. Adaugă-l pe primul pentru a-i vedea camerele aici.
+Adaugă un recorder (Ctrl+N)
+Adaugă un recorder nou...
+Recorder adăugat
+fă dublu clic pe o cameră din listă pentru a o afișa
+Introdu adresa (IP sau nume de gazdă) recorderului ca în aplicația oficială. Portul implicit este 34567; utilizatorul este de obicei admin.
+Apasă mai întâi Anulează pentru a opri exportul.
+Ceasul recorderului
+Mișcare
+Persoană
+Alarmă
+Se încarcă...
+Temă
+Întunecată
+Luminoasă
+Automat (după sistem)

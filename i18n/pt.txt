@@ -1,0 +1,301 @@
+Ao vivo
+Reprodução
+Gravadores
+Alarmes
+Adicionar gravador...
+Editar...
+Remover
+Atualizar
+Adicionar todos os canais à vista
+Abrir reprodução
+Nome
+Endereço
+Porta
+Utilizador
+Palavra-passe
+Guardar
+Cancelar
+Grelha
+Ronda
+Intervalo da ronda (s)
+Ver
+Idioma
+Automático
+Sair
+Página
+Página anterior
+Página seguinte
+Captura
+Remover da vista
+Maximizar / restaurar
+Largue aqui uma câmara
+Faça duplo clique num canal da lista para o adicionar
+A ligar...
+Offline
+Reproduzir
+Pausa
+Evento anterior
+Evento seguinte
+Gravação anterior
+Gravação seguinte
+Recente
+min atrás
+Aproximar
+Afastar
+Dia anterior
+Dia seguinte
+Velocidade
+Canal
+Gravador
+Sem gravações neste dia
+Gravação
+Evento (movimento)
+Ir para
+Fim da gravação
+Guardado
+Hora
+Evento
+Ainda sem alarmes
+Duplo clique: abrir reprodução
+A procurar...
+Espaço: pausa · Esquerda/Direita: 10 s (Shift: 1 min) · N/P: evento · roda: zoom
+Fluxo principal (HD)
+Fluxo secundário (SD)
+Sem gravadores. Use Gravadores > Adicionar gravador.
+Exportar clipe...
+Exportar
+Fechar
+Cancelado
+De (HH:MM:SS)
+Até (HH:MM:SS)
+Incluir áudio
+Transferência rápida (mais rápida que o tempo real se a ligação permitir)
+O vídeo é copiado sem recodificar; o corte começa na imagem-chave anterior à hora de início.
+Use HH:MM:SS
+O clipe deve ter pelo menos 10 segundos
+O clipe pode ter no máximo 4 horas
+Ficheiro
+Procurar...
+Editar gravador
+Adicionar gravador
+Remover gravador
+Adicionar à vista
+Na vista ao vivo
+Duplo clique: adicionar à vista
+Arraste para um mosaico
+Reinicie a aplicação para mudar o idioma.
+Ecrã inteiro
+Esticar os fluxos secundários para 16:9
+Mostra os fluxos secundários 4:3 na mesma forma 16:9 do fluxo principal
+Gerir gravador
+Guardar como JSON...
+Filtrar...
+Definição
+Valor
+Copiar
+Vista só de leitura. Números de série, endereços MAC e credenciais estão ocultos. As definições só podem ser alteradas no menu do próprio gravador ou na aplicação oficial.
+Modelo
+Firmware
+Compilado
+Tempo de atividade
+Canais
+Discos
+Resumo
+Definições de gravação
+Câmaras
+Armazenamento
+Rede
+Hora e região
+Contas
+Avançado
+Modelo, firmware e estado do gravador de relance
+Câmaras ligadas: estado e definições de vídeo dos fluxos principal e secundário
+Como e quando os canais são gravados e o que acontece quando o disco está cheio
+Discos rígidos, espaço livre e intervalo de tempo das gravações guardadas
+Endereço, portas e servidor de hora do gravador
+Relógio, formatos de data e hora, idioma, hora de verão
+Utilizadores e grupos de permissões do gravador
+Todas as definições lidas do gravador como árvore em bruto, com filtro e exportação
+Sim
+Não
+Ligado
+Desligado
+desligado
+Dispositivo
+Estado
+Capacidades
+Versão de software indicada pelo gravador
+Câmaras online
+Clientes ligados
+Sessões atualmente abertas no gravador (incluindo esta)
+Valor em bruto indicado pelo gravador; a unidade não está confirmada
+Entradas / saídas de alarme
+Entradas de áudio
+Áudio bidirecional
+Estado
+Resolução
+Fluxo principal (gravação)
+Fluxo secundário (grelha ao vivo)
+Áudio
+Câmara
+Quando o disco está cheio
+Modo
+OverWrite: as gravações mais antigas são substituídas; caso contrário a gravação para
+Alerta de pouco espaço
+Ativado
+Alertar abaixo de (% livre)
+Modo de gravação
+Pré-gravação
+Duração do ficheiro
+Redundância
+Definições de gravação por câmara. O horário semanal está em Avançado > Record.
+Disco
+Partição
+Função
+Tamanho
+Livre
+Gravação mais antiga
+Gravação mais recente
+A gravar agora
+Reserva
+OK
+Os tamanhos assumem que o gravador indica megabytes. Formatar e particionar não está disponível aqui.
+DHCP
+Endereço IP
+Máscara de sub-rede
+Gateway
+Nome do anfitrião
+Portas e limites
+Porta de multimédia (TCP)
+A porta à qual esta aplicação se liga
+Porta web (HTTP)
+Porta SSL
+Porta UDP
+Ligações máx.
+Plano de transferência
+Servidor de hora (NTP)
+Servidor
+Período de atualização (min)
+Fuso horário
+Valor em bruto indicado pelo gravador
+Relógio
+Diferença para este computador (s)
+Hora do gravador menos a hora deste computador; as posições da linha cronológica usam a hora do gravador
+Hora automática (NTP)
+Formato
+Formato da data
+Separador da data
+Formato da hora
+Formato de vídeo
+Hora de verão
+Regra
+Utilizadores
+Grupos
+Grupo
+Descrição
+Integrado
+Início de sessão partilhado
+Permissões
+As palavras-passe e os seus hashes nunca são lidos para esta aplicação.
+Definições
+Arranque
+Capturas
+Definições de reprodução
+Definições de alarme
+Aspeto
+Acerca
+O que acontece ao iniciar a aplicação e que fluxos são usados
+Gravadores e contas, com teste de ligação
+Onde e como os clipes MP4 são guardados
+Onde e como as imagens fixas são guardadas
+Valores predefinidos da vista de reprodução
+Como os alarmes são sinalizados
+Idioma e ronda
+Ficheiro de configuração, privacidade e reposição
+Ao iniciar a aplicação
+Esperar: mostrar a vista ao vivo e ligar às câmaras só quando eu premir Ligar
+Ligar às câmaras de imediato
+Abrir separador
+Disposição da grelha
+Último utilizado
+A árvore de gravadores, os alarmes e o separador Gravador ligam-se sempre: só os fluxos de vídeo esperam.
+Fluxos de vídeo na grelha ao vivo
+Fluxo secundário: pouca carga, ideal para muitas câmaras (recomendado)
+Fluxo principal: qualidade total, pesado para a rede e o CPU
+Automático: fluxo principal numa grelha 1×1, secundário nos restantes casos
+Esticar os fluxos secundários para 16:9 como o principal
+Um mosaico maximizado (duplo clique) muda sempre para o fluxo principal. As alterações aplicam-se na próxima ligação.
+Adicionar...
+Testar ligação
+Teste de ligação
+A testar...
+Selecione primeiro um gravador.
+Ligado
+As palavras-passe são guardadas em texto simples no ficheiro de configuração. O teste só lê: inicia sessão, pede as informações do dispositivo e a hora, e depois desliga.
+Ligar e iniciar sessão
+Ler informações do dispositivo
+Ler o relógio do gravador
+Iniciar sessão
+Pasta
+Pasta de exportação
+Pasta das capturas
+Abrir pasta
+Predefinição
+Valores predefinidos da janela de exportação
+Nome do ficheiro
+Modelo do nome
+Exemplo
+Se o ficheiro existir
+Acrescentar um número ao nome (nome_2)
+Substituir o ficheiro antigo
+Perguntar-me
+Campos disponíveis
+Os carateres não permitidos em nomes de ficheiros são substituídos por _.
+Formato do ficheiro
+Qualidade JPEG
+sem perdas, grande
+mais pequeno
+Na reprodução a hora da imagem é a do gravador; na vista ao vivo, a deste computador.
+Onde começa a reprodução
+Perto da gravação mais recente do dia
+Alguns minutos antes de agora
+Controlos
+Velocidade predefinida
+Salto (teclas de seta, botões -/+)
+Quando um gravador indica movimento ou outro alarme
+Fazer piscar a moldura vermelha da câmara durante
+Emitir um sinal sonoro
+Os alarmes de todos os gravadores são listados no painel à direita; faça duplo clique numa entrada para abrir a gravação.
+Ficheiro de configuração
+As palavras-passe dos gravadores são guardadas neste ficheiro em texto simples (legível apenas pelo seu utilizador no Linux). Mantenha o ficheiro fora de cópias de segurança e repositórios.
+Repor
+Repor definições predefinidas
+Repor todas as definições deste separador para os valores predefinidos? Os gravadores e as câmaras são mantidos.
+Cliente só de leitura para gravadores que usam DVRIP / XMEye. Nunca altera definições, apaga gravações nem formata discos do gravador.
+O ficheiro existe
+O ficheiro já existe
+Substituir
+Acrescentar número
+Falha na captura
+Ligar
+Desligar
+Ligar às câmaras
+Parar todos os fluxos das câmaras
+Não ligado
+Exportar MP4
+Ainda sem gravadores. Adicione o primeiro para ver aqui as suas câmaras.
+Adicionar um gravador (Ctrl+N)
+Adicionar novo gravador...
+Gravador adicionado
+faça duplo clique numa câmara da lista para a mostrar
+Introduza o endereço (IP ou nome do anfitrião) do gravador como na aplicação oficial. A porta predefinida é 34567; o utilizador é normalmente admin.
+Prima Cancelar para parar primeiro a exportação.
+Relógio do gravador
+Movimento
+Pessoa
+Alarme
+A carregar...
+Tema
+Escuro
+Claro
+Automático (segue o sistema)

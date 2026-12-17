@@ -1,0 +1,301 @@
+Direkte
+Avspilling
+Opptakere
+Alarmer
+Legg til opptaker...
+Rediger...
+Fjern
+Oppdater
+Legg til alle kanaler i visningen
+Åpne avspilling
+Navn
+Adresse
+Port
+Bruker
+Passord
+Lagre
+Avbryt
+Rutenett
+Runde
+Rundeintervall (s)
+Vis
+Språk
+Automatisk
+Avslutt
+Side
+Forrige side
+Neste side
+Øyeblikksbilde
+Fjern fra visningen
+Maksimer / gjenopprett
+Slipp et kamera her
+Dobbeltklikk på en kanal i listen for å legge den til
+Kobler til...
+Frakoblet
+Spill av
+Pause
+Forrige hendelse
+Neste hendelse
+Forrige opptak
+Neste opptak
+Nylig
+min siden
+Zoom inn
+Zoom ut
+Forrige dag
+Neste dag
+Hastighet
+Kanal
+Opptaker
+Ingen opptak denne dagen
+Opptak
+Hendelse (bevegelse)
+Gå til
+Slutt på opptaket
+Lagret
+Tid
+Hendelse
+Ingen alarmer ennå
+Dobbeltklikk: åpne avspilling
+Søker...
+Mellomrom: pause · Venstre/Høyre: 10 s (Skift: 1 min) · N/P: hendelse · hjul: zoom
+Hovedstrøm (HD)
+Understrøm (SD)
+Ingen opptakere. Bruk Opptakere > Legg til opptaker.
+Eksporter klipp...
+Eksporter
+Lukk
+Avbrutt
+Fra (HH:MM:SS)
+Til (HH:MM:SS)
+Ta med lyd
+Rask overføring (raskere enn sanntid når linjen tillater det)
+Videoen kopieres uten omkoding; klippet starter ved nøkkelbildet før starttidspunktet.
+Bruk HH:MM:SS
+Klippet må være minst 10 sekunder langt
+Klippet kan være maks 4 timer langt
+Fil
+Bla gjennom...
+Rediger opptaker
+Legg til opptaker
+Fjern opptaker
+Legg til i visningen
+I direktevisningen
+Dobbeltklikk: legg til i visningen
+Dra til en rute
+Start programmet på nytt for å endre språk.
+Fullskjerm
+Strekk understrømmer til 16:9
+Viser 4:3-understrømmer i samme 16:9-format som hovedstrømmen
+Administrer opptaker
+Lagre som JSON...
+Filtrer...
+Innstilling
+Verdi
+Kopier
+Skrivebeskyttet visning. Serienumre, MAC-adresser og påloggingsinformasjon er skjult. Innstillinger kan bare endres i opptakerens egen meny eller i den offisielle appen.
+Modell
+Firmware
+Bygget
+Oppetid
+Kanaler
+Disker
+Oversikt
+Opptaksinnstillinger
+Kameraer
+Lagring
+Nettverk
+Tid og region
+Kontoer
+Avansert
+Opptakerens modell, firmware og tilstand i korte trekk
+Tilkoblede kameraer: status og videoinnstillinger for hoved- og understrøm
+Hvordan og når kanaler tas opp, og hva som skjer når disken er full
+Harddisker, ledig plass og tidsrom for lagrede opptak
+Opptakerens adresse, porter og tidsserver
+Klokke, dato- og tidsformater, språk, sommertid
+Opptakerens brukere og tillatelsesgrupper
+Alle innstillinger lest fra opptakeren som et råtre, med filter og eksport
+Ja
+Nei
+På
+Av
+av
+Enhet
+Tilstand
+Funksjoner
+Programvareversjon oppgitt av opptakeren
+Kameraer på nett
+Tilkoblede klienter
+Økter som er åpne på opptakeren nå (inkludert denne)
+Råverdi oppgitt av opptakeren; enheten er ikke bekreftet
+Alarminnganger / -utganger
+Lydinnganger
+Toveislyd
+Status
+Oppløsning
+Hovedstrøm (opptak)
+Understrøm (direkterutenett)
+Lyd
+Kamera
+Når disken er full
+Modus
+OverWrite: de eldste opptakene erstattes; ellers stopper opptaket
+Varsel om lav plass
+Aktivert
+Varsle under (% ledig)
+Opptaksmodus
+Forhåndsopptak
+Fillengde
+Redundans
+Opptaksinnstillinger per kamera. Ukeplanen finnes under Avansert > Record.
+Disk
+Partisjon
+Rolle
+Størrelse
+Ledig
+Eldste opptak
+Nyeste opptak
+Tar opp nå
+Reserve
+OK
+Størrelser forutsetter at opptakeren oppgir megabyte. Formatering og partisjonering er ikke tilgjengelig her.
+DHCP
+IP-adresse
+Nettmaske
+Gateway
+Vertsnavn
+Porter og grenser
+Medieport (TCP)
+Porten dette programmet kobler til
+Webport (HTTP)
+SSL-port
+UDP-port
+Maks tilkoblinger
+Overføringsplan
+Tidsserver (NTP)
+Server
+Oppdateringsperiode (min)
+Tidssone
+Råverdi oppgitt av opptakeren
+Klokke
+Forskjell fra denne datamaskinen (s)
+Opptakerens tid minus denne datamaskinens tid; posisjoner på tidslinjen bruker opptakerens tid
+Automatisk tid (NTP)
+Format
+Datoformat
+Datoskilletegn
+Tidsformat
+Videoformat
+Sommertid
+Regel
+Brukere
+Grupper
+Gruppe
+Beskrivelse
+Innebygd
+Delt pålogging
+Tillatelser
+Passord og hashene deres leses aldri inn i dette programmet.
+Innstillinger
+Oppstart
+Øyeblikksbilder
+Avspillingsinnstillinger
+Alarminnstillinger
+Utseende
+Om
+Hva som skjer når programmet starter, og hvilke strømmer som brukes
+Opptakere og kontoer, med tilkoblingstest
+Hvor og hvordan MP4-klipp lagres
+Hvor og hvordan stillbilder lagres
+Standardverdier for avspillingsvisningen
+Hvordan alarmer signaliseres
+Språk og runde
+Konfigurasjonsfil, personvern og tilbakestilling
+Når programmet starter
+Vent: vis direktevisningen og koble til kameraene først når jeg trykker Koble til
+Koble til kameraene med en gang
+Åpne fane
+Rutenettoppsett
+Sist brukt
+Opptakertreet, alarmene og fanen Opptaker kobler alltid til: bare videostrømmene venter.
+Videostrømmer i direkterutenettet
+Understrøm: lav belastning, best for mange kameraer (anbefalt)
+Hovedstrøm: full kvalitet, tung for nettverk og prosessor
+Automatisk: hovedstrøm for 1×1-rutenett, ellers understrøm
+Strekk understrømmer til 16:9 som hovedstrømmen
+En maksimert rute (dobbeltklikk) bytter alltid til hovedstrømmen. Endringer gjelder fra neste tilkobling.
+Legg til...
+Test tilkobling
+Tilkoblingstest
+Tester...
+Velg en opptaker først.
+Tilkoblet
+Passord lagres i klartekst i konfigurasjonsfilen. Testen leser bare: den logger inn, ber om enhetsinformasjon og klokken, og kobler så fra.
+Koble til og logg inn
+Les enhetsinformasjon
+Les opptakerens klokke
+Logg inn
+Mappe
+Eksportmappe
+Mappe for øyeblikksbilder
+Åpne mappe
+Standard
+Standardverdier for eksportvinduet
+Filnavn
+Navnemal
+Eksempel
+Hvis filen finnes
+Legg til et tall i navnet (navn_2)
+Overskriv den gamle filen
+Spør meg
+Tilgjengelige felt
+Tegn som ikke er tillatt i filnavn erstattes med _.
+Filformat
+JPEG-kvalitet
+tapsfri, stor
+mindre
+Ved avspilling er bildets tid opptakerens tid, i direktevisningen denne datamaskinens tid.
+Hvor avspillingen starter
+Nær dagens nyeste opptak
+Et antall minutter før nå
+Kontroller
+Standardhastighet
+Hoppsteg (piltaster, -/+-knapper)
+Når en opptaker rapporterer bevegelse eller annen alarm
+Blink kameraets røde ramme i
+Spill av et pip
+Alarmer fra alle opptakere vises i panelet til høyre; dobbeltklikk på en oppføring for å åpne opptaket.
+Konfigurasjonsfil
+Opptakernes passord lagres i denne filen i klartekst (kun lesbar for din bruker på Linux). Hold filen utenfor sikkerhetskopier og arkiver.
+Tilbakestill
+Tilbakestill innstillinger til standard
+Tilbakestille alle innstillinger på denne fanen til standard? Opptakere og kameraer beholdes.
+Skrivebeskyttet klient for opptakere som snakker DVRIP / XMEye. Den endrer aldri innstillinger, sletter ikke opptak og formaterer ikke disker på opptakeren.
+Filen finnes
+Filen finnes allerede
+Overskriv
+Legg til et tall
+Øyeblikksbildet mislyktes
+Koble til
+Koble fra
+Koble til kameraene
+Stopp alle kamerastrømmer
+Ikke tilkoblet
+Eksporter MP4
+Ingen opptakere ennå. Legg til den første for å se kameraene her.
+Legg til en opptaker (Ctrl+N)
+Legg til ny opptaker...
+Opptaker lagt til
+dobbeltklikk på et kamera i listen for å vise det
+Skriv inn opptakerens adresse (IP eller vertsnavn) som i den offisielle appen. Standardport er 34567; brukeren er vanligvis admin.
+Trykk Avbryt for å stoppe eksporten først.
+Opptakerens klokke
+Bevegelse
+Menneske
+Alarm
+Laster...
+Tema
+Mørkt
+Lyst
+Automatisk (følger systemet)

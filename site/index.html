@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XVR Eye Desktop – a read-only desktop client for XMEye / DVRIP recorders</title>
+<meta name="keywords" content="XMEye, DVRIP, NVR, DVR, CCTV, video surveillance, Qt 6, C++, desktop client, playback, FFmpeg, H.265">
+<meta name="description" content="Native C++ / Qt 6 desktop client for XMEye / DVRIP NVR/DVR recorders: live wall, playback with a two-level timeline, MP4 export, alarms. Linux and Windows.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#10151c;--panel:#18202a;--text:#e6ebf2;--mute:#9aa7b8;--acc:#4c9aff;--line:#263140}
+@media (prefers-color-scheme:light){:root{--bg:#f5f7fa;--panel:#fff;--text:#16202c;--mute:#5a6879;--acc:#1a6fe0;--line:#d9e0ea}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+a{color:var(--acc)}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.hero{padding:56px 0 32px;text-align:center}header.hero img.logo{width:96px;height:96px}
+h1{font-size:2.4rem;margin:.4em 0 .2em}h2{font-size:1.6rem;margin:2.2em 0 .6em}h3{margin:1.4em 0 .4em}
+.lead{max-width:720px;margin:0 auto;color:var(--mute);font-size:1.15rem}
+.btns{margin:28px 0 8px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600}
+.btn.alt{background:transparent;border:1px solid var(--acc);color:var(--acc)}
+.badges{color:var(--mute);font-size:.95rem}
+img.shot{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}.card h3{margin-top:0}.card p{margin:0;color:var(--mute)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+figure{margin:0}figcaption{color:var(--mute);font-size:.9rem;margin-top:6px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px;overflow:auto}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92em}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0;color:var(--mute);font-size:.9rem}
+.note{background:var(--panel);border-left:4px solid var(--acc);padding:12px 16px;border-radius:6px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <img class="logo" src="icon.svg" alt="">
+  <h1>XVR Eye Desktop</h1>
+  <p class="lead">A native desktop client for XMEye / DVRIP network recorders, made for a guard desk: many cameras on one screen, fast playback with a two-level timeline and one alarm list for all recorders. <strong>Read-only</strong> – it never changes a setting on the recorder.</p>
+  <div class="btns">
+    <a class="btn" href="https://github.com/Noneawe/xvr-eye-desktop/releases/latest">Download</a>
+    <a class="btn alt" href="https://github.com/Noneawe/xvr-eye-desktop">Source on GitHub</a>
+  </div>
+  <div class="badges">Linux x86_64 · Windows 10/11 · 16 languages · light / dark / automatic theme · AGPL-3.0</div>
+</div></header>
+
+<main class="wrap">
+  <img class="shot" src="screenshots/live-2x2.png" alt="Live view, 2x2 grid">
+  <p class="note">All pictures on this page come from the built-in demo mode: a fictitious recorder and a CRT-style test card instead of camera video. No real camera, address or account is shown.</p>
+
+  <h2>Features</h2>
+  <div class="grid">
+    <div class="card"><h3>Live wall</h3><p>1×1 to 4×4 grids with pages, automatic tour, drag and drop. Tiles use the sub stream; a full-size tile switches to the main stream. H.264 and H.265.</p></div>
+    <div class="card"><h3>Playback</h3><p>Day map with recordings and motion events, click or drag to seek, a second zoomed bar that follows the position, previous/next event, speeds 0.5×–11×, snapshots.</p></div>
+    <div class="card"><h3>MP4 export</h3><p>Cut a clip straight from the recorder, with or without audio, without re-encoding.</p></div>
+    <div class="card"><h3>Alarms</h3><p>Motion and human-detection events from every recorder in one list; the tile blinks, a double-click opens playback just before the event.</p></div>
+    <div class="card"><h3>Recorder inspector</h3><p>Read-only view of model, cameras and stream settings, disks, network, clock and accounts (never passwords), plus a raw tree with JSON export.</p></div>
+    <div class="card"><h3>Many recorders</h3><p>Any number of recorders in one window, one-click "Add recorder" with a connection test.</p></div>
+    <div class="card"><h3>Themes and languages</h3><p>Light, dark or automatic (follows the system live). English, Español, Português, Français, Deutsch, Italiano, 中文, 日本語, Polski, Українська, Български, Română, Suomi, Svenska, Norsk.</p></div>
+    <div class="card"><h3>Native and light</h3><p>C++17 core, Qt 6 interface, FFmpeg decoding. One folder, no installer, no cloud.</p></div>
+  </div>
+
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <figure><img class="shot" src="screenshots/playback.png" alt="Playback"><figcaption>Playback with the zoomed timeline</figcaption></figure>
+    <figure><img class="shot" src="screenshots/live-3x3.png" alt="Live 3x3"><figcaption>Live wall, 3×3</figcaption></figure>
+    <figure><img class="shot" src="screenshots/recorder-cameras.png" alt="Cameras"><figcaption>Recorder inspector: cameras</figcaption></figure>
+    <figure><img class="shot" src="screenshots/recorder-overview.png" alt="Overview"><figcaption>Recorder inspector: overview</figcaption></figure>
+    <figure><img class="shot" src="screenshots/live-light.png" alt="Light theme"><figcaption>Light theme</figcaption></figure>
+    <figure><img class="shot" src="screenshots/live-polish.png" alt="Polish interface"><figcaption>Polish interface</figcaption></figure>
+    <figure><img class="shot" src="screenshots/export-dialog.png" alt="Export"><figcaption>MP4 export</figcaption></figure>
+    <figure><img class="shot" src="screenshots/add-recorder.png" alt="Add recorder"><figcaption>Adding a recorder</figcaption></figure>
+  </div>
+
+  <h2>Install</h2>
+  <h3>Linux</h3>
+<pre><code>sudo apt install libopengl0 libegl1 libgl1 libfontconfig1 libdbus-1-3 libxkbcommon-x11-0 libx11-xcb1 \
+  libxcb-cursor0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-render-util0 libxcb-shape0 libxcb-xkb1
+tar xf xvr-eye-desktop-qt-linux-x86_64.tar.xz
+cd xvr-eye-desktop-qt &amp;&amp; ./xvr-eye-desktop-qt
+./install-launcher.sh     # optional: menu entry and icon</code></pre>
+  <h3>Windows</h3>
+  <p>Unpack <code>xvr-eye-desktop-qt-win64.zip</code> and run <code>xvr-eye-desktop-qt.exe</code>. This build has been run under Wine only so far.</p>
+  <h3>Try it without a recorder</h3>
+<pre><code>./xvr-eye-desktop-qt --demo</code></pre>
+
+  <h2>Build from source</h2>
+<pre><code>pip install aqtinstall &amp;&amp; aqt install-qt linux desktop 6.8.3 linux_gcc_64
+./scripts/build-linux-qt.sh        # tests + dist/xvr-eye-desktop-qt-linux-x86_64.tar.xz
+./scripts/build-windows-qt.sh      # cross-build, dist/xvr-eye-desktop-qt-win64.zip</code></pre>
+
+  <h2>Safety and licence</h2>
+  <p>The client only reads: live video, playback, day map, clock and alarm events. It does not change settings, delete recordings or format disks. Passwords are stored in the local configuration file in plain text (mode 0600). Licensed under AGPL-3.0; uses Qt 6 (LGPL), FFmpeg (LGPL), Dear ImGui, nlohmann/json and stb (MIT / public domain).</p>
+</main>
+<footer><div class="wrap">XVR Eye Desktop · AGPL-3.0 · <a href="https://github.com/Noneawe/xvr-eye-desktop">GitHub</a></div></footer>
+</body>
+</html>
